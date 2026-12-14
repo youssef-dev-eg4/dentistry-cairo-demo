@@ -1,0 +1,1729 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dentistry of Cairo | عيادة طب وتجميل الأسنان — التجمع الخامس</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230A3323'/%3E%3Cpath d='M16 6C12.5 6 9.5 8.2 9.5 11.8C9.5 14.3 10.8 16.2 11.4 18.5C12.1 21.1 12.3 25.5 14.2 25.5C15.6 25.5 15.7 21.2 16 21.2C16.3 21.2 16.4 25.5 17.8 25.5C19.7 25.5 19.9 21.1 20.6 18.5C21.2 16.2 22.5 14.3 22.5 11.8C22.5 8.2 19.5 6 16 6Z' fill='%23F7F4D5'/%3E%3C/svg%3E" />
+  <meta name="description" content="رعاية متكاملة لطب وتجميل وزراعة الأسنان في التجمع الخامس، القاهرة الجديدة. خطة علاج مكتوبة وتكلفة واضحة قبل بدء أي إجراء." />
+
+  <!-- Typography: IBM Plex Sans Arabic & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            emeraldDeep: {
+              DEFAULT: '#0A3323',
+              light: '#124934',
+              dark: '#062217',
+            },
+            beigeWarm: {
+              DEFAULT: '#F7F4D5',
+              soft: '#FBF9E8',
+              border: '#E5DFB3',
+            },
+            goldAccent: {
+              DEFAULT: '#C59B43',
+              hover: '#B08734',
+            },
+            tealMuted: '#14534D',
+          },
+          fontFamily: {
+            arabic: ['IBM Plex Sans Arabic', 'sans-serif'],
+            latin: ['Plus Jakarta Sans', 'IBM Plex Sans Arabic', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@0.468.0"></script>
+
+  <style>
+    :root {
+      --emerald-deep: #0A3323;
+      --beige-warm: #F7F4D5;
+      --gold-accent: #C59B43;
+    }
+
+    body {
+      font-family: 'IBM Plex Sans Arabic', sans-serif;
+      color: #162620;
+      background-color: #FFFFFF;
+      overflow-x: hidden;
+    }
+
+    html[lang="en"] body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+
+    .font-num,
+    html[lang="en"] h1,
+    html[lang="en"] h2,
+    html[lang="en"] h3,
+    html[lang="en"] h4 {
+      font-family: 'Plus Jakarta Sans', 'IBM Plex Sans Arabic', sans-serif;
+    }
+
+    section[id] {
+      scroll-margin-top: 6rem;
+    }
+
+    /* Clean height-adaptive FAQ using native <details> */
+    details summary::-webkit-details-marker {
+      display: none;
+    }
+    details[open] .faq-icon {
+      transform: rotate(180deg);
+    }
+
+    /* Subtle card transition */
+    .service-card {
+      transition: transform 0.25s ease, border-color 0.25s ease, opacity 0.25s ease;
+    }
+    .service-card:hover {
+      transform: translateY(-3px);
+    }
+
+    /* Mobile bottom bar safe area */
+    @media (max-width: 767px) {
+      body {
+        padding-bottom: 4.5rem;
+      }
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-beigeWarm selection:text-emeraldDeep">
+
+  <!-- =========================================================
+       CLEAN SINGLE DEMO BANNER
+  ========================================================== -->
+  <div class="bg-beigeWarm text-emeraldDeep text-xs py-2 px-4 text-center border-b border-beigeWarm-border">
+    <span class="font-semibold" data-i18n="demoBanner">
+      نموذج عرض تفاعلي قابل للتخصيص بالكامل باسم وهوية عيادتك — جاهز للربط المباشر بواتساب العيادة.
+    </span>
+  </div>
+
+  <!-- =========================================================
+       TOP INFO BAR & STICKY HEADER
+  ========================================================== -->
+  <div class="bg-emeraldDeep text-white/90 text-xs py-2 px-4 hidden sm:block">
+    <div class="max-w-7xl mx-auto flex items-center justify-between">
+      <div class="flex items-center gap-6">
+        <span class="flex items-center gap-1.5">
+          <i data-lucide="map-pin" class="w-3.5 h-3.5 text-goldAccent"></i>
+          <span class="clinic-address-text">التجمع الخامس، القاهرة الجديدة</span>
+        </span>
+        <span class="flex items-center gap-1.5">
+          <i data-lucide="clock" class="w-3.5 h-3.5 text-goldAccent"></i>
+          <span class="clinic-hours-text">السبت – الخميس: ١١:٠٠ صباحاً – ٩:٠٠ مساءً</span>
+        </span>
+      </div>
+      <div class="flex items-center gap-4">
+        <span class="flex items-center gap-1.5 text-beigeWarm">
+          <i data-lucide="shield-check" class="w-3.5 h-3.5 text-goldAccent"></i>
+          <span data-i18n="topSterilization">تعقيم أوتوكلاف كامل وأدوات أحادية الاستخدام</span>
+        </span>
+      </div>
+    </div>
+  </div>
+
+  <header id="navbar" class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200/80 transition-shadow">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Brand Identity -->
+        <a href="#home" class="flex items-center gap-3 group">
+          <div class="w-10 h-10 rounded-xl bg-emeraldDeep flex items-center justify-center text-beigeWarm shrink-0">
+            <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 2C8.5 2 5.5 4.2 5.5 7.8C5.5 10.3 6.8 12.2 7.4 14.5C8.1 17.1 8.3 21.5 10.2 21.5C11.6 21.5 11.7 17.2 12 17.2C12.3 17.2 12.4 21.5 13.8 21.5C15.7 21.5 15.9 17.1 16.6 14.5C17.2 12.2 18.5 10.3 18.5 7.8C18.5 4.2 15.5 2 12 2Z" />
+            </svg>
+          </div>
+          <div>
+            <span class="clinic-name-text block font-bold text-lg text-emeraldDeep leading-tight">Dentistry of Cairo</span>
+            <span class="block text-[11px] text-slate-500 font-medium" data-i18n="brandSubtitle">التجمع الخامس • القاهرة الجديدة</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden lg:flex items-center gap-6 text-sm font-semibold text-slate-700">
+          <a href="#visit-steps" class="hover:text-emeraldDeep transition-colors" data-i18n="navSteps">خطوات الزيارة</a>
+          <a href="#services" class="hover:text-emeraldDeep transition-colors" data-i18n="navServices">الخدمات</a>
+          <a href="#tech-showcase" class="hover:text-emeraldDeep transition-colors" data-i18n="navTech">التقنيات والمراحل</a>
+          <a href="#doctors" class="hover:text-emeraldDeep transition-colors" data-i18n="navDoctors">الأطباء</a>
+          <a href="#pricing" class="hover:text-emeraldDeep transition-colors" data-i18n="navPricing">الأسعار والدفع</a>
+          <a href="#faq" class="hover:text-emeraldDeep transition-colors" data-i18n="navFaq">الأسئلة الشائعة</a>
+        </nav>
+
+        <!-- Actions: Language Switcher & Booking CTA -->
+        <div class="flex items-center gap-2.5 sm:gap-3">
+          <button
+            id="lang-toggle"
+            type="button"
+            onclick="toggleLanguage()"
+            class="px-3.5 py-2 rounded-xl border border-emeraldDeep/20 text-emeraldDeep text-xs font-bold hover:bg-beigeWarm-soft transition-colors font-num"
+            aria-label="Switch Language"
+          >
+            EN
+          </button>
+
+          <a
+            href="#quick-booking"
+            class="hidden sm:inline-flex items-center gap-2 bg-emeraldDeep hover:bg-emeraldDeep-light text-white text-sm font-semibold px-5 py-2.5 rounded-xl transition-colors"
+          >
+            <i data-lucide="calendar" class="w-4 h-4 text-goldAccent"></i>
+            <span data-i18n="navBookBtn">احجز موعدك</span>
+          </a>
+
+          <button
+            id="mobile-menu-btn"
+            type="button"
+            aria-label="Toggle Menu"
+            class="lg:hidden p-2 rounded-xl text-emeraldDeep hover:bg-beigeWarm-soft"
+          >
+            <i data-lucide="menu" class="w-6 h-6"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 pt-3 pb-5 space-y-2">
+      <a href="#visit-steps" class="mobile-link block py-2 px-3 rounded-xl text-sm font-semibold text-slate-700 hover:bg-beigeWarm-soft" data-i18n="navSteps">خطوات الزيارة</a>
+      <a href="#services" class="mobile-link block py-2 px-3 rounded-xl text-sm font-semibold text-slate-700 hover:bg-beigeWarm-soft" data-i18n="navServices">الخدمات</a>
+      <a href="#tech-showcase" class="mobile-link block py-2 px-3 rounded-xl text-sm font-semibold text-slate-700 hover:bg-beigeWarm-soft" data-i18n="navTech">التقنيات والمراحل</a>
+      <a href="#doctors" class="mobile-link block py-2 px-3 rounded-xl text-sm font-semibold text-slate-700 hover:bg-beigeWarm-soft" data-i18n="navDoctors">الأطباء</a>
+      <a href="#pricing" class="mobile-link block py-2 px-3 rounded-xl text-sm font-semibold text-slate-700 hover:bg-beigeWarm-soft" data-i18n="navPricing">الأسعار والدفع</a>
+      <a href="#faq" class="mobile-link block py-2 px-3 rounded-xl text-sm font-semibold text-slate-700 hover:bg-beigeWarm-soft" data-i18n="navFaq">الأسئلة الشائعة</a>
+    </div>
+  </header>
+
+  <!-- =========================================================
+       1. HERO SECTION + FIRST VISIT BREAKDOWN CARD
+  ========================================================== -->
+  <section id="home" class="relative bg-beigeWarm-soft border-b border-beigeWarm-border/60 py-12 sm:py-16 lg:py-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        
+        <!-- Primary Value Proposition -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 bg-white border border-beigeWarm-border px-3.5 py-1.5 rounded-xl text-xs font-semibold text-emeraldDeep">
+            <span class="w-2 h-2 rounded-full bg-emeraldDeep"></span>
+            <span data-i18n="heroBadge">التجمع الخامس • القاهرة الجديدة</span>
+          </div>
+
+          <h1 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-emeraldDeep leading-[1.2]" data-i18n="heroTitle">
+            خطة علاج مكتوبة وتكلفة محددة قبل بدء أي إجراء
+          </h1>
+
+          <p class="text-base sm:text-lg text-slate-700 leading-relaxed max-w-2xl" data-i18n="heroSubtitle">
+            في عيادة Dentistry of Cairo بالتجمع الخامس، نبدأ بفحص دقيق وأشعة رقمية لشرح حالة أسنانك بوضوح تام، مع جدول زمني وتكلفة ثابتة دون أي مفاجآت أثناء العلاج.
+          </p>
+
+          <!-- Primary & Secondary CTAs -->
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 pt-1">
+            <a
+              href="#quick-booking"
+              class="inline-flex items-center justify-center gap-2 bg-emeraldDeep hover:bg-emeraldDeep-light text-white font-semibold text-base px-7 py-3.5 rounded-xl transition-colors"
+            >
+              <i data-lucide="message-circle" class="w-5 h-5 text-goldAccent"></i>
+              <span data-i18n="heroCtaPrimary">احجز كشفك عبر واتساب</span>
+            </a>
+
+            <a
+              href="tel:+201000000000"
+              class="clinic-phone-link inline-flex items-center justify-center gap-2 bg-white hover:bg-beigeWarm text-emeraldDeep border border-emeraldDeep/20 font-semibold text-base px-6 py-3.5 rounded-xl transition-colors"
+            >
+              <i data-lucide="phone" class="w-4 h-4 text-emeraldDeep"></i>
+              <span data-i18n="heroCtaSecondary">اتصال مباشر بالعيادة</span>
+            </a>
+          </div>
+
+          <!-- Practical Trust Highlights -->
+          <div class="pt-3 grid sm:grid-cols-3 gap-3 text-xs sm:text-sm text-slate-700 font-medium">
+            <div class="flex items-center gap-2 bg-white/80 px-3.5 py-2.5 rounded-xl border border-beigeWarm-border/70">
+              <i data-lucide="file-check-2" class="w-4 h-4 text-emeraldDeep shrink-0"></i>
+              <span data-i18n="heroPill1">تكلفة مكتوبة مسبقاً</span>
+            </div>
+            <div class="flex items-center gap-2 bg-white/80 px-3.5 py-2.5 rounded-xl border border-beigeWarm-border/70">
+              <i data-lucide="shield" class="w-4 h-4 text-emeraldDeep shrink-0"></i>
+              <span data-i18n="heroPill2">تعقيم أوتوكلاف معتمد</span>
+            </div>
+            <div class="flex items-center gap-2 bg-white/80 px-3.5 py-2.5 rounded-xl border border-beigeWarm-border/70">
+              <i data-lucide="wallet" class="w-4 h-4 text-emeraldDeep shrink-0"></i>
+              <span data-i18n="heroPill3">إنستاباي وتقسيط مرن</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Clinic Photo + First Visit Card (30-45 min) -->
+        <div class="lg:col-span-5 space-y-5">
+          <div class="rounded-2xl overflow-hidden border border-beigeWarm-border bg-white shadow-sm">
+            <img
+              src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1000&q=85"
+              alt="غرفة الفحص في عيادة Dentistry of Cairo بالتجمع الخامس"
+              class="w-full h-60 sm:h-64 object-cover"
+            />
+            <!-- First Visit Breakdown -->
+            <div class="p-6 bg-white">
+              <div class="flex items-center justify-between gap-2 pb-3 border-b border-slate-100">
+                <h2 class="font-bold text-base sm:text-lg text-emeraldDeep" data-i18n="firstVisitCardTitle">
+                  ماذا تشمل زيارتك الأولى؟
+                </h2>
+                <span class="inline-flex items-center gap-1 bg-beigeWarm text-emeraldDeep text-xs font-bold px-3 py-1 rounded-lg font-num" data-i18n="firstVisitDuration">
+                  ٣٠ – ٤٥ دقيقة
+                </span>
+              </div>
+
+              <ul class="mt-4 space-y-2.5 text-sm text-slate-700">
+                <li class="flex items-start gap-2.5">
+                  <i data-lucide="check" class="w-4 h-4 text-emeraldDeep mt-1 shrink-0"></i>
+                  <span data-i18n="firstVisitItem1">فحص شامل للأسنان واللثة وتقييم أي آلام حالية</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <i data-lucide="check" class="w-4 h-4 text-emeraldDeep mt-1 shrink-0"></i>
+                  <span data-i18n="firstVisitItem2">أشعة رقمية موضعية عند الحاجة لتشخيص دقيق</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <i data-lucide="check" class="w-4 h-4 text-emeraldDeep mt-1 shrink-0"></i>
+                  <span data-i18n="firstVisitItem3">شرح البدائل العلاجية المتاحة ومميزات كل خيار</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <i data-lucide="check" class="w-4 h-4 text-emeraldDeep mt-1 shrink-0"></i>
+                  <span data-i18n="firstVisitItem4">خطة علاج مكتوبة بالتكلفة النهائية وعدد الجلسات</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       2. HOW YOUR VISIT WORKS (3-STEP JOURNEY)
+  ========================================================== -->
+  <section id="visit-steps" class="py-16 lg:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl">
+        <span class="text-xs font-bold uppercase tracking-wider text-goldAccent" data-i18n="stepsEyebrow">آلية العمل في العيادة</span>
+        <h2 class="mt-2 text-2xl sm:text-3xl font-bold text-emeraldDeep" data-i18n="stepsTitle">
+          كيف تسير زيارتك في ٣ خطوات واضحة؟
+        </h2>
+        <p class="mt-2 text-slate-600 text-sm sm:text-base" data-i18n="stepsSubtitle">
+          نحترم وقتك ونحرص على أن تكون على دراية كاملة بكل خطوة قبل اتخاذ أي قرار علاجي.
+        </p>
+      </div>
+
+      <div class="mt-10 grid md:grid-cols-3 gap-6">
+        <!-- Step 1 -->
+        <div class="p-6 rounded-2xl bg-beigeWarm-soft border border-beigeWarm-border">
+          <div class="flex items-center justify-between mb-4">
+            <span class="font-num text-2xl font-extrabold text-emeraldDeep">01</span>
+            <div class="w-10 h-10 rounded-xl bg-emeraldDeep text-beigeWarm flex items-center justify-center">
+              <i data-lucide="message-square" class="w-5 h-5"></i>
+            </div>
+          </div>
+          <h3 class="font-bold text-lg text-emeraldDeep" data-i18n="step1Title">حجز سريع عبر واتساب</h3>
+          <p class="mt-2 text-sm text-slate-700 leading-relaxed" data-i18n="step1Desc">
+            اختر الخدمة والوقت المناسب لك من النموذج أسفل الصفحة، وسيتم تأكيد موعدك مباشرة دون انتظار طويل على الهاتف.
+          </p>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="p-6 rounded-2xl bg-beigeWarm-soft border border-beigeWarm-border">
+          <div class="flex items-center justify-between mb-4">
+            <span class="font-num text-2xl font-extrabold text-emeraldDeep">02</span>
+            <div class="w-10 h-10 rounded-xl bg-emeraldDeep text-beigeWarm flex items-center justify-center">
+              <i data-lucide="scan-line" class="w-5 h-5"></i>
+            </div>
+          </div>
+          <h3 class="font-bold text-lg text-emeraldDeep" data-i18n="step2Title">فحص دقيق وأشعة رقمية</h3>
+          <p class="mt-2 text-sm text-slate-700 leading-relaxed" data-i18n="step2Desc">
+            يقوم الطبيب بفحص الحالة واستعراض الأشعة معك على الشاشة لشرح وضع كل ضرس أو سن بلغة بسيطة وواضحة.
+          </p>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="p-6 rounded-2xl bg-beigeWarm-soft border border-beigeWarm-border">
+          <div class="flex items-center justify-between mb-4">
+            <span class="font-num text-2xl font-extrabold text-emeraldDeep">03</span>
+            <div class="w-10 h-10 rounded-xl bg-emeraldDeep text-beigeWarm flex items-center justify-center">
+              <i data-lucide="file-text" class="w-5 h-5"></i>
+            </div>
+          </div>
+          <h3 class="font-bold text-lg text-emeraldDeep" data-i18n="step3Title">خطة علاج وتكلفة مكتوبة</h3>
+          <p class="mt-2 text-sm text-slate-700 leading-relaxed" data-i18n="step3Desc">
+            تستلم خطة مفصلة تشمل عدد الزيارات، الخامات المستخدمة، والتكلفة الإجمالية الثابتة لتبدأ العلاج وأنت مطمئن.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       3. INTERACTIVE SERVICES SHOWCASE
+  ========================================================== -->
+  <section id="services" class="py-16 lg:py-24 bg-slate-50 border-y border-slate-200/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-goldAccent" data-i18n="servicesEyebrow">التخصصات العلاجية</span>
+          <h2 class="mt-2 text-2xl sm:text-3xl font-bold text-emeraldDeep" data-i18n="servicesTitle">
+            خدمات طب وتجميل الأسنان في مكان واحد
+          </h2>
+        </div>
+
+        <!-- Category Filters -->
+        <div class="flex flex-wrap gap-2" role="tablist">
+          <button onclick="filterServices('all', this)" class="filter-btn active bg-emeraldDeep text-white text-xs sm:text-sm font-semibold px-4 py-2 rounded-xl transition-colors" data-i18n="filterAll">
+            جميع الخدمات
+          </button>
+          <button onclick="filterServices('cosmetic', this)" class="filter-btn bg-white text-slate-700 hover:bg-beigeWarm-soft border border-slate-200 text-xs sm:text-sm font-semibold px-4 py-2 rounded-xl transition-colors" data-i18n="filterCosmetic">
+            التجميل والتركيبات
+          </button>
+          <button onclick="filterServices('implants', this)" class="filter-btn bg-white text-slate-700 hover:bg-beigeWarm-soft border border-slate-200 text-xs sm:text-sm font-semibold px-4 py-2 rounded-xl transition-colors" data-i18n="filterImplants">
+            زراعة الأسنان
+          </button>
+          <button onclick="filterServices('general', this)" class="filter-btn bg-white text-slate-700 hover:bg-beigeWarm-soft border border-slate-200 text-xs sm:text-sm font-semibold px-4 py-2 rounded-xl transition-colors" data-i18n="filterGeneral">
+            العلاج التحفظي والعصب
+          </button>
+          <button onclick="filterServices('ortho', this)" class="filter-btn bg-white text-slate-700 hover:bg-beigeWarm-soft border border-slate-200 text-xs sm:text-sm font-semibold px-4 py-2 rounded-xl transition-colors" data-i18n="filterOrtho">
+            تقويم الأسنان
+          </button>
+        </div>
+      </div>
+
+      <!-- Service Cards Grid -->
+      <div class="mt-10 grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        
+        <!-- Service 1 -->
+        <article data-category="implants" class="service-card bg-white rounded-2xl p-6 border border-slate-200/90 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <div class="w-11 h-11 rounded-xl bg-beigeWarm text-emeraldDeep flex items-center justify-center">
+                <i data-lucide="shield-check" class="w-5 h-5"></i>
+              </div>
+              <span class="font-num text-xs font-bold text-emeraldDeep bg-beigeWarm-soft px-3 py-1 rounded-lg border border-beigeWarm-border" data-i18n="srv1Price">
+                تبدأ من ١٨,٠٠٠ ج.م
+              </span>
+            </div>
+            <h3 class="font-bold text-lg text-emeraldDeep" data-i18n="srv1Title">زراعة الأسنان الموجهة ثلاثية الأبعاد</h3>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed" data-i18n="srv1Desc">
+              تعويض الأسنان المفقودة بغرسات تيتانيوم ألمانية أو سويسرية معتمدة، مع تخطيط رقمي بالأشعة المقطعية لضمان ثبات عالٍ ومظهر طبيعي.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between">
+            <span class="text-xs text-slate-500" data-i18n="srv1Time">تقييم بالأشعة المقطعية</span>
+            <button onclick="bookService('زراعة الأسنان')" class="inline-flex items-center gap-1.5 text-sm font-bold text-emeraldDeep hover:text-goldAccent transition-colors">
+              <span data-i18n="bookBtnLabel">احجز</span>
+              <i data-lucide="arrow-up-left" class="w-4 h-4"></i>
+            </button>
+          </div>
+        </article>
+
+        <!-- Service 2 -->
+        <article data-category="cosmetic" class="service-card bg-white rounded-2xl p-6 border border-slate-200/90 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <div class="w-11 h-11 rounded-xl bg-beigeWarm text-emeraldDeep flex items-center justify-center">
+                <i data-lucide="crown" class="w-5 h-5"></i>
+              </div>
+              <span class="font-num text-xs font-bold text-emeraldDeep bg-beigeWarm-soft px-3 py-1 rounded-lg border border-beigeWarm-border" data-i18n="srv2Price">
+                تبدأ من ٦,٥٠٠ ج.م
+              </span>
+            </div>
+            <h3 class="font-bold text-lg text-emeraldDeep" data-i18n="srv2Title">تركيبات الزيركون والإيماكس</h3>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed" data-i18n="srv2Desc">
+              تيجان وجسور خزفية عالية المتانة مصممة رقمياً بالماسح الضوئي دون طبعات تقليدية مزعجة، بدرجة لون مطابقة للأسنان الطبيعية.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between">
+            <span class="text-xs text-slate-500" data-i18n="srv2Time">٢ – ٣ زيارات</span>
+            <button onclick="bookService('تركيبات الزيركون والإيماكس')" class="inline-flex items-center gap-1.5 text-sm font-bold text-emeraldDeep hover:text-goldAccent transition-colors">
+              <span data-i18n="bookBtnLabel">احجز</span>
+              <i data-lucide="arrow-up-left" class="w-4 h-4"></i>
+            </button>
+          </div>
+        </article>
+
+        <!-- Service 3 -->
+        <article data-category="cosmetic" class="service-card bg-white rounded-2xl p-6 border border-slate-200/90 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <div class="w-11 h-11 rounded-xl bg-beigeWarm text-emeraldDeep flex items-center justify-center">
+                <i data-lucide="sparkles" class="w-5 h-5"></i>
+              </div>
+              <span class="font-num text-xs font-bold text-emeraldDeep bg-beigeWarm-soft px-3 py-1 rounded-lg border border-beigeWarm-border" data-i18n="srv3Price">
+                تبدأ من ٧,٥٠٠ ج.م / سن
+              </span>
+            </div>
+            <h3 class="font-bold text-lg text-emeraldDeep" data-i18n="srv3Title">عدسات الأسنان التجميلية (Veneers)</h3>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed" data-i18n="srv3Desc">
+              قشور خزفية رقيقة لتصحيح التصبغات الدائمة، الفراغات البسيطة، وتفاوت أطوال الأسنان مع الحفاظ على أكبر قدر ممكن من مينا الأسنان.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between">
+            <span class="text-xs text-slate-500" data-i18n="srv3Time">معاينة رقمية مسبقة</span>
+            <button onclick="bookService('عدسات الأسنان التجميلية')" class="inline-flex items-center gap-1.5 text-sm font-bold text-emeraldDeep hover:text-goldAccent transition-colors">
+              <span data-i18n="bookBtnLabel">احجز</span>
+              <i data-lucide="arrow-up-left" class="w-4 h-4"></i>
+            </button>
+          </div>
+        </article>
+
+        <!-- Service 4 -->
+        <article data-category="general" class="service-card bg-white rounded-2xl p-6 border border-slate-200/90 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <div class="w-11 h-11 rounded-xl bg-beigeWarm text-emeraldDeep flex items-center justify-center">
+                <i data-lucide="microscope" class="w-5 h-5"></i>
+              </div>
+              <span class="font-num text-xs font-bold text-emeraldDeep bg-beigeWarm-soft px-3 py-1 rounded-lg border border-beigeWarm-border" data-i18n="srv4Price">
+                تبدأ من ٣,٠٠٠ ج.م
+              </span>
+            </div>
+            <h3 class="font-bold text-lg text-emeraldDeep" data-i18n="srv4Title">علاج الجذور والعصب بالميكروسكوب</h3>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed" data-i18n="srv4Desc">
+              حشو عصب دقيق باستخدام أجهزة القياس الإلكترونية والميكروسكوب الجراحي لإنقاذ الضروس المتضررة وإنهاء الألم في أقل عدد من الجلسات.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between">
+            <span class="text-xs text-slate-500" data-i18n="srv4Time">تخدير موضعي مريح</span>
+            <button onclick="bookService('علاج الجذور والعصب')" class="inline-flex items-center gap-1.5 text-sm font-bold text-emeraldDeep hover:text-goldAccent transition-colors">
+              <span data-i18n="bookBtnLabel">احجز</span>
+              <i data-lucide="arrow-up-left" class="w-4 h-4"></i>
+            </button>
+          </div>
+        </article>
+
+        <!-- Service 5 -->
+        <article data-category="ortho" class="service-card bg-white rounded-2xl p-6 border border-slate-200/90 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <div class="w-11 h-11 rounded-xl bg-beigeWarm text-emeraldDeep flex items-center justify-center">
+                <i data-lucide="smile" class="w-5 h-5"></i>
+              </div>
+              <span class="font-num text-xs font-bold text-emeraldDeep bg-beigeWarm-soft px-3 py-1 rounded-lg border border-beigeWarm-border" data-i18n="srv5Price">
+                تبدأ من ٢٥,٠٠٠ ج.م
+              </span>
+            </div>
+            <h3 class="font-bold text-lg text-emeraldDeep" data-i18n="srv5Title">التقويم الشفاف والمعدني</h3>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed" data-i18n="srv5Desc">
+              تعديل اصطفاف الأسنان وإطباق الفكين باستخدام القوالب الشفافة القابلة للإزالة أو التقويم الثابت، مع خطة متابعة شهرية منتظمة.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between">
+            <span class="text-xs text-slate-500" data-i18n="srv5Time">متاح بنظام التقسيط</span>
+            <button onclick="bookService('التقويم الشفاف والمعدني')" class="inline-flex items-center gap-1.5 text-sm font-bold text-emeraldDeep hover:text-goldAccent transition-colors">
+              <span data-i18n="bookBtnLabel">احجز</span>
+              <i data-lucide="arrow-up-left" class="w-4 h-4"></i>
+            </button>
+          </div>
+        </article>
+
+        <!-- Service 6 -->
+        <article data-category="general" class="service-card bg-white rounded-2xl p-6 border border-slate-200/90 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <div class="w-11 h-11 rounded-xl bg-beigeWarm text-emeraldDeep flex items-center justify-center">
+                <i data-lucide="heart-pulse" class="w-5 h-5"></i>
+              </div>
+              <span class="font-num text-xs font-bold text-emeraldDeep bg-beigeWarm-soft px-3 py-1 rounded-lg border border-beigeWarm-border" data-i18n="srv6Price">
+                ٩٠٠ ج.م
+              </span>
+            </div>
+            <h3 class="font-bold text-lg text-emeraldDeep" data-i18n="srv6Title">تنظيف الجير وتلميع الأسنان والكشف</h3>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed" data-i18n="srv6Desc">
+              إزالة الرواسب الجيرية والتصبغات السطحية بالموجات فوق الصوتية مع فحص وقائي شامل للحفاظ على صحة اللثة والأسنان.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between">
+            <span class="text-xs text-slate-500" data-i18n="srv6Time">جلسة واحدة (٤٠ دقيقة)</span>
+            <button onclick="bookService('تنظيف الجير والكشف')" class="inline-flex items-center gap-1.5 text-sm font-bold text-emeraldDeep hover:text-goldAccent transition-colors">
+              <span data-i18n="bookBtnLabel">احجز</span>
+              <i data-lucide="arrow-up-left" class="w-4 h-4"></i>
+            </button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       4. EDITORIAL TREATMENTS & TECHNOLOGY SHOWCASE + STERILIZATION
+  ========================================================== -->
+  <section id="tech-showcase" class="py-16 lg:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-10 items-start">
+        
+        <!-- Left: Sterilization & Safety Standards -->
+        <div class="lg:col-span-5 bg-emeraldDeep text-white rounded-2xl p-7 sm:p-8 space-y-6">
+          <div class="inline-flex items-center gap-2 bg-white/10 text-beigeWarm text-xs font-semibold px-3 py-1.5 rounded-lg">
+            <i data-lucide="shield-check" class="w-4 h-4 text-goldAccent"></i>
+            <span data-i18n="sterilBadge">معايير مكافحة العدوى</span>
+          </div>
+
+          <h2 class="text-2xl sm:text-3xl font-bold leading-snug" data-i18n="sterilTitle">
+            بروتوكول تعقيم صارم في كل غرفة علاج
+          </h2>
+
+          <p class="text-sm text-white/80 leading-relaxed" data-i18n="sterilSubtitle">
+            سلامة المريض هي الأساس الأول في عيادتنا. نلتزم بتطبيق إجراءات التعقيم القياسية قبل وبعد كل مريض دون استثناء:
+          </p>
+
+          <ul class="space-y-4 text-sm">
+            <li class="flex items-start gap-3">
+              <div class="w-7 h-7 rounded-lg bg-white/10 text-goldAccent flex items-center justify-center shrink-0 mt-0.5">
+                <i data-lucide="check" class="w-4 h-4"></i>
+              </div>
+              <div>
+                <strong class="block text-beigeWarm" data-i18n="steril1Title">أجهزة تعقيم أوتوكلاف (Class-B)</strong>
+                <span class="text-white/75 text-xs" data-i18n="steril1Desc">تعقيم الأدوات المعدنية بالبخار المضغوط وتغليفها في أكياس معقمة تُفتح أمامك.</span>
+              </div>
+            </li>
+            <li class="flex items-start gap-3">
+              <div class="w-7 h-7 rounded-lg bg-white/10 text-goldAccent flex items-center justify-center shrink-0 mt-0.5">
+                <i data-lucide="check" class="w-4 h-4"></i>
+              </div>
+              <div>
+                <strong class="block text-beigeWarm" data-i18n="steril2Title">مستلزمات أحادية الاستخدام (Single-Use)</strong>
+                <span class="text-white/75 text-xs" data-i18n="steril2Desc">إبر التخدير، الأكواب، الماصات، والقفازات تُستخدم لمريض واحد فقط ثم يتم التخلص منها فوراً.</span>
+              </div>
+            </li>
+            <li class="flex items-start gap-3">
+              <div class="w-7 h-7 rounded-lg bg-white/10 text-goldAccent flex items-center justify-center shrink-0 mt-0.5">
+                <i data-lucide="check" class="w-4 h-4"></i>
+              </div>
+              <div>
+                <strong class="block text-beigeWarm" data-i18n="steril3Title">تطهير الأسطح ووحدة الأسنان بين الحالات</strong>
+                <span class="text-white/75 text-xs" data-i18n="steril3Desc">تطهير شامل لكرسي العلاج ولوحات التحكم بمحاليل طبية معتمدة بعد كل زيارة.</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Right: Editorial Procedure & Timeline Explorer -->
+        <div class="lg:col-span-7 bg-beigeWarm-soft border border-beigeWarm-border rounded-2xl p-6 sm:p-8">
+          <div class="flex flex-wrap items-center justify-between gap-4 pb-5 border-b border-beigeWarm-border">
+            <div>
+              <span class="text-xs font-bold text-goldAccent uppercase tracking-wider" data-i18n="techEyebrow">التقنيات والجدول الزمني</span>
+              <h3 class="text-xl sm:text-2xl font-bold text-emeraldDeep mt-1" data-i18n="techTitle">مراحل العلاج والتقنيات المستخدمة</h3>
+            </div>
+
+            <div class="flex flex-wrap gap-2">
+              <button onclick="selectTechTab(0, this)" class="tech-tab active bg-emeraldDeep text-white text-xs font-semibold px-3.5 py-2 rounded-xl transition-colors" data-i18n="techTab1">
+                الماسح الضوئي والتركيبات
+              </button>
+              <button onclick="selectTechTab(1, this)" class="tech-tab bg-white text-emeraldDeep border border-beigeWarm-border text-xs font-semibold px-3.5 py-2 rounded-xl transition-colors" data-i18n="techTab2">
+                الزراعة الموجهة 3D
+              </button>
+              <button onclick="selectTechTab(2, this)" class="tech-tab bg-white text-emeraldDeep border border-beigeWarm-border text-xs font-semibold px-3.5 py-2 rounded-xl transition-colors" data-i18n="techTab3">
+                الميكروسكوب وعلاج العصب
+              </button>
+            </div>
+          </div>
+
+          <div class="mt-6 grid sm:grid-cols-12 gap-6 items-center">
+            <div class="sm:col-span-5">
+              <img
+                id="tech-image"
+                src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=800&q=85"
+                alt="تقنيات طب الأسنان الرقمي"
+                class="w-full h-56 object-cover rounded-xl border border-beigeWarm-border"
+              />
+            </div>
+
+            <div class="sm:col-span-7 space-y-4">
+              <div class="flex items-center justify-between">
+                <h4 id="tech-heading" class="font-bold text-lg text-emeraldDeep">الماسح الضوئي ثلاثي الأبعاد للتركيبات</h4>
+                <span id="tech-timeline" class="font-num text-xs font-bold bg-white text-emeraldDeep px-3 py-1 rounded-lg border border-beigeWarm-border">
+                  ٢ – ٣ زيارات
+                </span>
+              </div>
+
+              <p id="tech-body" class="text-sm text-slate-700 leading-relaxed">
+                بدلاً من عجينة المقاسات التقليدية التي تسبب الغثيان، نستخدم كاميرا مسح ضوئي دقيقة لأخذ نموذج رقمي ثلاثي الأبعاد للأسنان في دقائق، مما يرفع دقة انطباق التركيبة ويقلل وقت التعديل.
+              </p>
+
+              <div class="bg-white rounded-xl p-4 border border-beigeWarm-border/80 space-y-2 text-xs text-slate-700">
+                <div class="flex items-center justify-between">
+                  <span class="font-semibold text-emeraldDeep" data-i18n="techStep1Label">الزيارة الأولى:</span>
+                  <span id="tech-visit-1">التحضير والمسح الضوئي واختيار درجة اللون</span>
+                </div>
+                <div class="flex items-center justify-between">
+                  <span class="font-semibold text-emeraldDeep" data-i18n="techStep2Label">الزيارة الثانية:</span>
+                  <span id="tech-visit-2">تجربة التركيبة النهائية وتثبيتها بدقة</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       5. DOCTORS SECTION
+  ========================================================== -->
+  <section id="doctors" class="py-16 lg:py-24 bg-slate-50 border-t border-slate-200/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl">
+        <span class="text-xs font-bold uppercase tracking-wider text-goldAccent" data-i18n="doctorsEyebrow">الفريق الطبي</span>
+        <h2 class="mt-2 text-2xl sm:text-3xl font-bold text-emeraldDeep" data-i18n="doctorsTitle">أطباء متخصصون بخبرة أكاديمية وعملية</h2>
+        <p class="mt-2 text-sm sm:text-base text-slate-600" data-i18n="doctorsSubtitle">
+          يحرص أطباؤنا على الاستماع لشكواك أولاً وشرح خطة العلاج بلغة واضحة دون مصطلحات معقدة.
+        </p>
+      </div>
+
+      <div class="mt-10 grid md:grid-cols-2 gap-8 max-w-5xl">
+        <!-- Doctor 1 -->
+        <div class="bg-white rounded-2xl border border-slate-200/90 overflow-hidden flex flex-col sm:flex-row">
+          <img
+            src="https://images.pexels.com/photos/34007071/pexels-photo-34007071/free-photo-of-middle-eastern-dentist-concentrating-in-clinic.jpeg?auto=compress&cs=tinysrgb&w=800"
+            alt="د. كريم حسن - استشاري تجميل وزراعة الأسنان"
+            class="w-full sm:w-48 h-64 sm:h-auto object-cover object-top shrink-0"
+          />
+          <div class="p-6 flex flex-col justify-between space-y-4">
+            <div>
+              <span class="inline-block text-xs font-semibold bg-beigeWarm text-emeraldDeep px-2.5 py-1 rounded-lg" data-i18n="doc1Role">
+                استشاري التركيبات وزراعة الأسنان
+              </span>
+              <h3 class="mt-2.5 font-bold text-xl text-emeraldDeep" data-i18n="doc1Name">د. كريم حسن</h3>
+              <p class="mt-2 text-sm text-slate-600 leading-relaxed" data-i18n="doc1Bio">
+                ماجستير الاستعاضة الصناعية وزراعة الأسنان. متخصص في إعادة تأهيل الفم الكامل، تركيبات الزيركون الرقمية، والزراعة الموجهة بالحاسوب.
+              </p>
+            </div>
+            <button
+              onclick="bookService('استشارة مع د. كريم حسن')"
+              class="self-start inline-flex items-center gap-1.5 text-sm font-bold text-emeraldDeep hover:text-goldAccent transition-colors"
+            >
+              <span data-i18n="doc1Cta">احجز موعداً مع د. كريم</span>
+              <i data-lucide="arrow-up-left" class="w-4 h-4"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Doctor 2 -->
+        <div class="bg-white rounded-2xl border border-slate-200/90 overflow-hidden flex flex-col sm:flex-row">
+          <img
+            src="https://images.pexels.com/photos/31141554/pexels-photo-31141554/free-photo-of-middle-eastern-female-doctor-in-hijab-holding-stethoscope.jpeg?auto=compress&cs=tinysrgb&w=800"
+            alt="د. فرح محمود - أخصائية علاج الجذور والتقويم"
+            class="w-full sm:w-48 h-64 sm:h-auto object-cover object-top shrink-0"
+          />
+          <div class="p-6 flex flex-col justify-between space-y-4">
+            <div>
+              <span class="inline-block text-xs font-semibold bg-beigeWarm text-emeraldDeep px-2.5 py-1 rounded-lg" data-i18n="doc2Role">
+                أخصائية علاج الجذور وتجميل الأسنان
+              </span>
+              <h3 class="mt-2.5 font-bold text-xl text-emeraldDeep" data-i18n="doc2Name">د. فرح محمود</h3>
+              <p class="mt-2 text-sm text-slate-600 leading-relaxed" data-i18n="doc2Bio">
+                خبرة واسعة في علاج العصب بالميكروسكوب، الحشوات التجميلية الدقيقة، وتصميم الابتسامة التحفظي بأسلوب هادئ يناسب المرضى الأكثر قلقاً.
+              </p>
+            </div>
+            <button
+              onclick="bookService('استشارة مع د. فرح محمود')"
+              class="self-start inline-flex items-center gap-1.5 text-sm font-bold text-emeraldDeep hover:text-goldAccent transition-colors"
+            >
+              <span data-i18n="doc2Cta">احجز موعداً مع د. فرح</span>
+              <i data-lucide="arrow-up-left" class="w-4 h-4"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       6. PRICING & EGYPTIAN PAYMENT METHODS
+  ========================================================== -->
+  <section id="pricing" class="py-16 lg:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl">
+        <span class="text-xs font-bold uppercase tracking-wider text-goldAccent" data-i18n="pricingEyebrow">الشفافية المالية</span>
+        <h2 class="mt-2 text-2xl sm:text-3xl font-bold text-emeraldDeep" data-i18n="pricingTitle">
+          باقات الفحص والأسعار الاسترشادية وخيارات السداد
+        </h2>
+        <p class="mt-2 text-sm sm:text-base text-slate-600" data-i18n="pricingSubtitle">
+          تُحدد التكلفة النهائية بدقة بعد الكشف والأشعة، وتُسلّم لك مكتوبة قبل بدء أي خطوة علاجية.
+        </p>
+      </div>
+
+      <!-- Pricing Cards -->
+      <div class="mt-10 grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="rounded-2xl p-6 bg-beigeWarm-soft border border-beigeWarm-border flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-bold text-emeraldDeep bg-white px-2.5 py-1 rounded-lg border border-beigeWarm-border" data-i18n="p1Tag">الزيارة الأولى</span>
+            <h3 class="mt-4 font-bold text-base text-emeraldDeep" data-i18n="p1Title">كشف شامل + أشعة رقمية</h3>
+            <p class="mt-3 font-num text-2xl font-extrabold text-emeraldDeep" data-i18n="p1Price">٥٠٠ ج.م</p>
+            <p class="mt-2 text-xs text-slate-600 leading-relaxed" data-i18n="p1Desc">تُخصم قيمة الكشف بالكامل من إجمالي خطة العلاج عند البدء.</p>
+          </div>
+          <button onclick="bookService('كشف شامل وأشعة رقمية')" class="mt-6 w-full py-2.5 rounded-xl bg-emeraldDeep text-white text-xs font-bold hover:bg-emeraldDeep-light transition-colors" data-i18n="bookBtnLabel">
+            احجز
+          </button>
+        </div>
+
+        <div class="rounded-2xl p-6 bg-white border border-slate-200 flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-bold text-slate-600 bg-slate-100 px-2.5 py-1 rounded-lg" data-i18n="p2Tag">العناية الوقائية</span>
+            <h3 class="mt-4 font-bold text-base text-emeraldDeep" data-i18n="p2Title">تنظيف الجير وتلميع الأسنان</h3>
+            <p class="mt-3 font-num text-2xl font-extrabold text-emeraldDeep" data-i18n="p2Price">٩٠٠ ج.م</p>
+            <p class="mt-2 text-xs text-slate-600 leading-relaxed" data-i18n="p2Desc">إزالة الرواسب الجيرية بالموجات فوق الصوتية مع تلميع لطيف للمينا.</p>
+          </div>
+          <button onclick="bookService('تنظيف الجير وتلميع الأسنان')" class="mt-6 w-full py-2.5 rounded-xl border border-emeraldDeep text-emeraldDeep text-xs font-bold hover:bg-beigeWarm-soft transition-colors" data-i18n="bookBtnLabel">
+            احجز
+          </button>
+        </div>
+
+        <div class="rounded-2xl p-6 bg-white border border-slate-200 flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-bold text-slate-600 bg-slate-100 px-2.5 py-1 rounded-lg" data-i18n="p3Tag">التركيبات</span>
+            <h3 class="mt-4 font-bold text-base text-emeraldDeep" data-i18n="p3Title">طربوش زيركون ألماني</h3>
+            <p class="mt-3 font-num text-2xl font-extrabold text-emeraldDeep" data-i18n="p3Price">٦,٥٠٠ ج.م</p>
+            <p class="mt-2 text-xs text-slate-600 leading-relaxed" data-i18n="p3Desc">تصميم رقمي بالماسح الضوئي مع ضمان على جودة الخامة والانطباق.</p>
+          </div>
+          <button onclick="bookService('طربوش زيركون ألماني')" class="mt-6 w-full py-2.5 rounded-xl border border-emeraldDeep text-emeraldDeep text-xs font-bold hover:bg-beigeWarm-soft transition-colors" data-i18n="bookBtnLabel">
+            احجز
+          </button>
+        </div>
+
+        <div class="rounded-2xl p-6 bg-white border border-slate-200 flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-bold text-slate-600 bg-slate-100 px-2.5 py-1 rounded-lg" data-i18n="p4Tag">الزراعة</span>
+            <h3 class="mt-4 font-bold text-base text-emeraldDeep" data-i18n="p4Title">زراعة سن واحد متكاملة</h3>
+            <p class="mt-3 font-num text-2xl font-extrabold text-emeraldDeep" data-i18n="p4Price">١٨,٠٠٠ ج.م</p>
+            <p class="mt-2 text-xs text-slate-600 leading-relaxed" data-i18n="p4Desc">تشمل الغرسة التيتانيوم والدعامة والتركيبة النهائية حسب تقييم العظم.</p>
+          </div>
+          <button onclick="bookService('زراعة سن واحد متكاملة')" class="mt-6 w-full py-2.5 rounded-xl border border-emeraldDeep text-emeraldDeep text-xs font-bold hover:bg-beigeWarm-soft transition-colors" data-i18n="bookBtnLabel">
+            احجز
+          </button>
+        </div>
+      </div>
+
+      <!-- Local Egyptian Payment Methods Bar -->
+      <div class="mt-8 rounded-2xl bg-beigeWarm-soft border border-beigeWarm-border p-6 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+        <div>
+          <h3 class="font-bold text-base sm:text-lg text-emeraldDeep" data-i18n="payTitle">
+            طرق الدفع المتاحة في العيادة
+          </h3>
+          <p class="text-xs sm:text-sm text-slate-600 mt-1" data-i18n="paySubtitle">
+            نوفر وسائل دفع متنوعة وخطط تقسيط ميسرة للتركيبات والزراعة والتقويم:
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2.5 text-xs font-bold text-emeraldDeep">
+          <span class="inline-flex items-center gap-1.5 bg-white px-3.5 py-2 rounded-xl border border-beigeWarm-border">
+            <i data-lucide="banknote" class="w-4 h-4 text-goldAccent"></i>
+            <span data-i18n="payCash">كاش (Cash)</span>
+          </span>
+          <span class="inline-flex items-center gap-1.5 bg-white px-3.5 py-2 rounded-xl border border-beigeWarm-border font-num">
+            <i data-lucide="credit-card" class="w-4 h-4 text-goldAccent"></i>
+            <span>Visa / Mastercard</span>
+          </span>
+          <span class="inline-flex items-center gap-1.5 bg-white px-3.5 py-2 rounded-xl border border-beigeWarm-border font-num">
+            <i data-lucide="smartphone" class="w-4 h-4 text-goldAccent"></i>
+            <span>InstaPay</span>
+          </span>
+          <span class="inline-flex items-center gap-1.5 bg-white px-3.5 py-2 rounded-xl border border-beigeWarm-border font-num">
+            <i data-lucide="wallet" class="w-4 h-4 text-goldAccent"></i>
+            <span>Vodafone Cash</span>
+          </span>
+          <span class="inline-flex items-center gap-1.5 bg-emeraldDeep text-beigeWarm px-3.5 py-2 rounded-xl">
+            <i data-lucide="calendar-range" class="w-4 h-4 text-goldAccent"></i>
+            <span data-i18n="payInstallments">خطط تقسيط مرنة</span>
+          </span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       7. PATIENT REVIEWS
+  ========================================================== -->
+  <section class="py-16 bg-slate-50 border-t border-slate-200/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl">
+        <span class="text-xs font-bold uppercase tracking-wider text-goldAccent" data-i18n="reviewsEyebrow">آراء المراجعين</span>
+        <h2 class="mt-2 text-2xl sm:text-3xl font-bold text-emeraldDeep" data-i18n="reviewsTitle">تجارب مرضانا في التجمع الخامس</h2>
+      </div>
+
+      <div class="mt-8 grid md:grid-cols-3 gap-6">
+        <div class="bg-white p-6 rounded-2xl border border-slate-200/90 flex flex-col justify-between">
+          <p class="text-sm text-slate-700 leading-relaxed" data-i18n="rev1Text">
+            "أكتر حاجة ريحتني إن الدكتور شرح لي خطة العلاج بالتفصيل وكتب التكلفة كاملة من أول زيارة، ومفيش أي تأخير عن ميعاد الحجز."
+          </p>
+          <div class="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between">
+            <span class="font-bold text-sm text-emeraldDeep" data-i18n="rev1Author">نور عبدالرحمن</span>
+            <span class="text-xs text-slate-500" data-i18n="rev1Service">تركيبات زيركون</span>
+          </div>
+        </div>
+
+        <div class="bg-white p-6 rounded-2xl border border-slate-200/90 flex flex-col justify-between">
+          <p class="text-sm text-slate-700 leading-relaxed" data-i18n="rev2Text">
+            "كنت متوتر جداً من حشو العصب، لكن د. فرح كانت هادئة جداً والتخدير كان مريح وخلصنا الجلسة بدون أي ألم."
+          </p>
+          <div class="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between">
+            <span class="font-bold text-sm text-emeraldDeep" data-i18n="rev2Author">عمر هاني</span>
+            <span class="text-xs text-slate-500" data-i18n="rev2Service">علاج الجذور</span>
+          </div>
+        </div>
+
+        <div class="bg-white p-6 rounded-2xl border border-slate-200/90 flex flex-col justify-between">
+          <p class="text-sm text-slate-700 leading-relaxed" data-i18n="rev3Text">
+            "العيادة نظيفة جداً والتعقيم واضح من أول ما بتقعد على الكرسي، والدفع بإنستاباي سهل وسريع."
+          </p>
+          <div class="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between">
+            <span class="font-bold text-sm text-emeraldDeep" data-i18n="rev3Author">سلمى مصطفى</span>
+            <span class="text-xs text-slate-500" data-i18n="rev3Service">تنظيف وكشف دوري</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       8. NATIVE HEIGHT-ADAPTIVE FAQ ACCORDION
+  ========================================================== -->
+  <section id="faq" class="py-16 lg:py-24 bg-white border-t border-slate-200/70">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto">
+        <span class="text-xs font-bold uppercase tracking-wider text-goldAccent" data-i18n="faqEyebrow">الأسئلة الشائعة</span>
+        <h2 class="mt-2 text-2xl sm:text-3xl font-bold text-emeraldDeep" data-i18n="faqTitle">إجابات واضحة قبل زيارتك</h2>
+      </div>
+
+      <div class="mt-10 space-y-3.5">
+        <details class="group rounded-2xl bg-beigeWarm-soft border border-beigeWarm-border overflow-hidden" open>
+          <summary class="flex items-center justify-between gap-4 p-5 cursor-pointer font-bold text-base text-emeraldDeep list-none">
+            <span data-i18n="faq1Q">هل أستلم تكلفة العلاج كاملة قبل البدء؟</span>
+            <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-emeraldDeep shrink-0 transition-transform duration-200"></i>
+          </summary>
+          <div class="px-5 pb-5 text-sm text-slate-700 leading-relaxed border-t border-beigeWarm-border/60 pt-3" data-i18n="faq1A">
+            نعم. بعد الكشف والأشعة في الزيارة الأولى، يوضح لك الطبيب خطة العلاج مكتوبة بالتكلفة الإجمالية وعدد الجلسات، ولا يتم بدء أي إجراء إلا بعد موافقتك.
+          </div>
+        </details>
+
+        <details class="group rounded-2xl bg-beigeWarm-soft border border-beigeWarm-border overflow-hidden">
+          <summary class="flex items-center justify-between gap-4 p-5 cursor-pointer font-bold text-base text-emeraldDeep list-none">
+            <span data-i18n="faq2Q">كم تستغرق الزيارة الأولى؟</span>
+            <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-emeraldDeep shrink-0 transition-transform duration-200"></i>
+          </summary>
+          <div class="px-5 pb-5 text-sm text-slate-700 leading-relaxed border-t border-beigeWarm-border/60 pt-3" data-i18n="faq2A">
+            تستغرق الزيارة الأولى من ٣٠ إلى ٤٥ دقيقة وتشمل الفحص السريري، الأشعة الرقمية الموضعية إذا لزم الأمر، ومناقشة الخطة العلاجية المناسبة لحالتك.
+          </div>
+        </details>
+
+        <details class="group rounded-2xl bg-beigeWarm-soft border border-beigeWarm-border overflow-hidden">
+          <summary class="flex items-center justify-between gap-4 p-5 cursor-pointer font-bold text-base text-emeraldDeep list-none">
+            <span data-i18n="faq3Q">هل يتوفر تقسيط للتركيبات أو زراعة الأسنان؟</span>
+            <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-emeraldDeep shrink-0 transition-transform duration-200"></i>
+          </summary>
+          <div class="px-5 pb-5 text-sm text-slate-700 leading-relaxed border-t border-beigeWarm-border/60 pt-3" data-i18n="faq3A">
+            نعم، تتوفر أنظمة تقسيط مباشرة على مراحل العلاج أو عبر البطاقات البنكية، بالإضافة إلى إمكانية السداد عبر InstaPay وVodafone Cash.
+          </div>
+        </details>
+
+        <details class="group rounded-2xl bg-beigeWarm-soft border border-beigeWarm-border overflow-hidden">
+          <summary class="flex items-center justify-between gap-4 p-5 cursor-pointer font-bold text-base text-emeraldDeep list-none">
+            <span data-i18n="faq4Q">هل تستقبلون حالات الطوارئ وألم الأسنان المفاجئ؟</span>
+            <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-emeraldDeep shrink-0 transition-transform duration-200"></i>
+          </summary>
+          <div class="px-5 pb-5 text-sm text-slate-700 leading-relaxed border-t border-beigeWarm-border/60 pt-3" data-i18n="faq4A">
+            نخصص مواعيد يومية للحالات العاجلة لتخفيف الألم الحاد أو التعامل مع كسر الأسنان والتركيبات. يمكنك التواصل مباشرة عبر واتساب أو الهاتف لتحديد أقرب موعد في نفس اليوم.
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       9. ON-PAGE QUICK WHATSAPP BOOKING FORM & LOCATION
+  ========================================================== -->
+  <section id="quick-booking" class="py-16 lg:py-24 bg-beigeWarm-soft border-t border-beigeWarm-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-10 items-start">
+        
+        <!-- Quick WhatsApp Booking Form -->
+        <div class="lg:col-span-6 bg-white rounded-2xl p-6 sm:p-8 border border-beigeWarm-border">
+          <span class="text-xs font-bold uppercase tracking-wider text-goldAccent" data-i18n="formEyebrow">حجز سريع ومباشر</span>
+          <h2 class="mt-1.5 text-2xl font-bold text-emeraldDeep" data-i18n="formTitle">احجز موعدك عبر واتساب في ثوانٍ</h2>
+          <p class="mt-1.5 text-sm text-slate-600" data-i18n="formSubtitle">
+            أدخل بياناتك وسيتم تجهيز رسالة واتساب منسقة لإرسالها مباشرة إلى موظف الاستقبال.
+          </p>
+
+          <form id="whatsapp-booking-form" class="mt-6 space-y-4" novalidate>
+            <div>
+              <label for="patient-name" class="block text-xs font-bold text-emeraldDeep mb-1.5" data-i18n="labelName">
+                الاسم بالكامل *
+              </label>
+              <input
+                type="text"
+                id="patient-name"
+                required
+                placeholder="مثال: أحمد محمود"
+                data-placeholder-ar="مثال: أحمد محمود"
+                data-placeholder-en="e.g., Ahmed Mahmoud"
+                class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 text-sm focus:outline-none focus:border-emeraldDeep focus:bg-white"
+              />
+            </div>
+
+            <div>
+              <label for="patient-phone" class="block text-xs font-bold text-emeraldDeep mb-1.5" data-i18n="labelPhone">
+                رقم الموبايل المصري (واتساب) *
+              </label>
+              <input
+                type="tel"
+                id="patient-phone"
+                required
+                inputmode="tel"
+                dir="ltr"
+                placeholder="010 XXXX XXXX"
+                class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 text-sm font-num text-left focus:outline-none focus:border-emeraldDeep focus:bg-white"
+              />
+              <p id="phone-error" class="hidden mt-1.5 text-xs text-rose-600 font-semibold" data-i18n="phoneErrorMsg">
+                يرجى إدخال رقم موبايل مصري صحيح مكون من ١١ رقماً يبدأ بـ 010 أو 011 أو 012 أو 015.
+              </p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label for="booking-service" class="block text-xs font-bold text-emeraldDeep mb-1.5" data-i18n="labelService">
+                  الخدمة المطلوبة
+                </label>
+                <select
+                  id="booking-service"
+                  class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 text-sm focus:outline-none focus:border-emeraldDeep focus:bg-white"
+                >
+                  <option value="كشف شامل وأشعة رقمية">كشف شامل وأشعة رقمية</option>
+                  <option value="زراعة الأسنان">زراعة الأسنان</option>
+                  <option value="تركيبات الزيركون والإيماكس">تركيبات الزيركون والإيماكس</option>
+                  <option value="عدسات الأسنان التجميلية">عدسات الأسنان التجميلية</option>
+                  <option value="علاج الجذور والعصب">علاج الجذور والعصب</option>
+                  <option value="التقويم الشفاف والمعدني">التقويم الشفاف والمعدني</option>
+                  <option value="تنظيف الجير والكشف">تنظيف الجير والكشف</option>
+                  <option value="حالة طارئة / ألم أسنان">حالة طارئة / ألم أسنان</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="booking-time" class="block text-xs font-bold text-emeraldDeep mb-1.5" data-i18n="labelTime">
+                  الفترة المفضلة
+                </label>
+                <select
+                  id="booking-time"
+                  class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 text-sm focus:outline-none focus:border-emeraldDeep focus:bg-white"
+                >
+                  <option value="فترة صباحية (١١ ص – ٣ م)">فترة صباحية (١١ ص – ٣ م)</option>
+                  <option value="فترة مسائية (٤ م – ٩ م)">فترة مسائية (٤ م – ٩ م)</option>
+                  <option value="أقرب موعد متاح">أقرب موعد متاح</option>
+                </select>
+              </div>
+            </div>
+
+            <button
+              type="submit"
+              class="w-full bg-emeraldDeep hover:bg-emeraldDeep-light text-white font-bold text-base py-3.5 rounded-xl transition-colors flex items-center justify-center gap-2"
+            >
+              <i data-lucide="message-circle" class="w-5 h-5 text-goldAccent"></i>
+              <span data-i18n="submitBookingBtn">إرسال طلب الحجز عبر واتساب</span>
+            </button>
+          </form>
+        </div>
+
+        <!-- Location & Clinic Hours -->
+        <div class="lg:col-span-6 space-y-6">
+          <div class="bg-white rounded-2xl p-6 sm:p-8 border border-beigeWarm-border space-y-5">
+            <h3 class="text-xl font-bold text-emeraldDeep" data-i18n="locTitle">موقع العيادة ومواعيد العمل</h3>
+
+            <div class="grid sm:grid-cols-2 gap-5 text-sm">
+              <div class="flex items-start gap-3">
+                <div class="w-10 h-10 rounded-xl bg-beigeWarm text-emeraldDeep flex items-center justify-center shrink-0">
+                  <i data-lucide="map-pin" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <p class="font-bold text-emeraldDeep" data-i18n="locAddressLabel">العنوان</p>
+                  <p class="clinic-address-text text-slate-600 mt-1">شارع التسعين الشمالي، التجمع الخامس، القاهرة الجديدة</p>
+                  <p class="text-xs text-tealMuted font-semibold mt-1" data-i18n="locParking">موقف سيارات متاح أمام المبنى الطبي</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3">
+                <div class="w-10 h-10 rounded-xl bg-beigeWarm text-emeraldDeep flex items-center justify-center shrink-0">
+                  <i data-lucide="clock" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <p class="font-bold text-emeraldDeep" data-i18n="locHoursLabel">مواعيد العمل</p>
+                  <p class="clinic-hours-text text-slate-600 mt-1">السبت – الخميس: ١١:٠٠ صباحاً – ٩:٠٠ مساءً</p>
+                  <p class="text-xs text-slate-500 mt-1" data-i18n="locFriday">الجمعة: مغلق</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="pt-4 border-t border-slate-100 flex flex-wrap gap-3">
+              <a
+                href="tel:+201000000000"
+                class="clinic-phone-link inline-flex items-center gap-2 bg-beigeWarm-soft hover:bg-beigeWarm text-emeraldDeep font-bold text-xs px-4 py-2.5 rounded-xl border border-beigeWarm-border transition-colors font-num"
+              >
+                <i data-lucide="phone" class="w-4 h-4"></i>
+                <span class="clinic-phone-display" dir="ltr">+20 100 000 0000</span>
+              </a>
+
+              <a
+                id="direct-whatsapp-btn"
+                href="#"
+                target="_blank"
+                rel="noopener"
+                class="inline-flex items-center gap-2 bg-[#1E7E53] hover:bg-[#186944] text-white font-bold text-xs px-4 py-2.5 rounded-xl transition-colors"
+              >
+                <i data-lucide="message-circle" class="w-4 h-4"></i>
+                <span data-i18n="directWaLabel">محادثة واتساب مباشرة</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Embedded Map -->
+          <div class="rounded-2xl overflow-hidden border border-beigeWarm-border h-64 bg-slate-200">
+            <iframe
+              title="موقع عيادة Dentistry of Cairo - التجمع الخامس"
+              src="https://maps.google.com/maps?q=Fifth%20Settlement%2C%20New%20Cairo%2C%20Egypt&output=embed"
+              class="w-full h-full border-0"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       10. FOOTER & DEVELOPER ATTRIBUTION
+  ========================================================== -->
+  <footer class="bg-emeraldDeep text-white pt-12 pb-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pb-8 border-b border-white/15">
+        <div>
+          <span class="clinic-name-text font-bold text-xl text-beigeWarm">Dentistry of Cairo</span>
+          <p class="text-xs text-white/75 mt-1" data-i18n="footerTagline">
+            طب وتجميل وزراعة الأسنان — التجمع الخامس، القاهرة الجديدة
+          </p>
+        </div>
+
+        <div class="flex flex-wrap gap-5 text-xs font-semibold text-white/85">
+          <a href="#visit-steps" class="hover:text-beigeWarm" data-i18n="navSteps">خطوات الزيارة</a>
+          <a href="#services" class="hover:text-beigeWarm" data-i18n="navServices">الخدمات</a>
+          <a href="#doctors" class="hover:text-beigeWarm" data-i18n="navDoctors">الأطباء</a>
+          <a href="#pricing" class="hover:text-beigeWarm" data-i18n="navPricing">الأسعار والدفع</a>
+          <a href="#quick-booking" class="hover:text-beigeWarm" data-i18n="navBookBtn">احجز موعدك</a>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-white/70">
+        <p>&copy; <span id="year-display" class="font-num"></span> <span class="clinic-name-text">Dentistry of Cairo</span>. <span data-i18n="rightsText">جميع الحقوق محفوظة.</span></p>
+        <p class="font-num text-beigeWarm/95 text-center sm:text-end">
+          Designed &amp; Developed by: Youssef Abdel Azez | Contact: <a href="mailto:youssefabdelaziz650@gmail.com" class="underline hover:text-white">youssefabdelaziz650@gmail.com</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       MOBILE STICKY ACTION BAR (3 CLEAR ACTIONS)
+  ========================================================== -->
+  <nav class="fixed bottom-0 inset-x-0 z-40 grid grid-cols-3 bg-white border-t border-slate-200 md:hidden" aria-label="Mobile Quick Actions">
+    <a href="tel:+201000000000" class="clinic-phone-link py-3 flex flex-col items-center justify-center gap-1 text-xs font-bold text-emeraldDeep">
+      <i data-lucide="phone" class="w-4 h-4"></i>
+      <span data-i18n="mobileCall">اتصال</span>
+    </a>
+    <a id="mobile-wa-bar-btn" href="#" target="_blank" rel="noopener" class="py-3 flex flex-col items-center justify-center gap-1 text-xs font-bold text-[#1E7E53] border-x border-slate-200">
+      <i data-lucide="message-circle" class="w-4 h-4"></i>
+      <span data-i18n="mobileWa">واتساب</span>
+    </a>
+    <a href="#quick-booking" class="py-3 flex flex-col items-center justify-center gap-1 text-xs font-bold bg-emeraldDeep text-beigeWarm">
+      <i data-lucide="calendar" class="w-4 h-4 text-goldAccent"></i>
+      <span data-i18n="mobileBook">احجز الآن</span>
+    </a>
+  </nav>
+
+  <!-- =========================================================
+       CLEAN CONFIGURATION & VANILLA JAVASCRIPT
+  ========================================================== -->
+  <script>
+    /**
+     * CENTRALIZED CLINIC CONFIGURATION (WHITE-LABEL READY)
+     * Update these fields once to customize the entire landing page for any clinic client.
+     */
+    const CLINIC_CONFIG = {
+      name: 'Dentistry of Cairo',
+      whatsappNumber: '201000000000', // International format without '+'
+      phoneDisplay: '+20 100 000 0000',
+      phoneTel: '+201000000000',
+      addressAr: 'شارع التسعين الشمالي، التجمع الخامس، القاهرة الجديدة',
+      addressEn: 'North 90th Street, Fifth Settlement, New Cairo',
+      hoursAr: 'السبت – الخميس: ١١:٠٠ صباحاً – ٩:٠٠ مساءً',
+      hoursEn: 'Sat – Thu: 11:00 AM – 9:00 PM',
+    };
+
+    // Bilingual Dictionary (Arabic-First + Natural English Toggle)
+    const TRANSLATIONS = {
+      ar: {
+        demoBanner: 'نموذج عرض تفاعلي قابل للتخصيص بالكامل باسم وهوية عيادتك — جاهز للربط المباشر بواتساب العيادة.',
+        topSterilization: 'تعقيم أوتوكلاف كامل وأدوات أحادية الاستخدام',
+        brandSubtitle: 'التجمع الخامس • القاهرة الجديدة',
+        navSteps: 'خطوات الزيارة',
+        navServices: 'الخدمات',
+        navTech: 'التقنيات والمراحل',
+        navDoctors: 'الأطباء',
+        navPricing: 'الأسعار والدفع',
+        navFaq: 'الأسئلة الشائعة',
+        navBookBtn: 'احجز موعدك',
+        heroBadge: 'التجمع الخامس • القاهرة الجديدة',
+        heroTitle: 'خطة علاج مكتوبة وتكلفة محددة قبل بدء أي إجراء',
+        heroSubtitle: 'في عيادة Dentistry of Cairo بالتجمع الخامس، نبدأ بفحص دقيق وأشعة رقمية لشرح حالة أسنانك بوضوح تام، مع جدول زمني وتكلفة ثابتة دون أي مفاجآت أثناء العلاج.',
+        heroCtaPrimary: 'احجز كشفك عبر واتساب',
+        heroCtaSecondary: 'اتصال مباشر بالعيادة',
+        heroPill1: 'تكلفة مكتوبة مسبقاً',
+        heroPill2: 'تعقيم أوتوكلاف معتمد',
+        heroPill3: 'إنستاباي وتقسيط مرن',
+        firstVisitCardTitle: 'ماذا تشمل زيارتك الأولى؟',
+        firstVisitDuration: '٣٠ – ٤٥ دقيقة',
+        firstVisitItem1: 'فحص شامل للأسنان واللثة وتقييم أي آلام حالية',
+        firstVisitItem2: 'أشعة رقمية موضعية عند الحاجة لتشخيص دقيق',
+        firstVisitItem3: 'شرح البدائل العلاجية المتاحة ومميزات كل خيار',
+        firstVisitItem4: 'خطة علاج مكتوبة بالتكلفة النهائية وعدد الجلسات',
+        stepsEyebrow: 'آلية العمل في العيادة',
+        stepsTitle: 'كيف تسير زيارتك في ٣ خطوات واضحة؟',
+        stepsSubtitle: 'نحترم وقتك ونحرص على أن تكون على دراية كاملة بكل خطوة قبل اتخاذ أي قرار علاجي.',
+        step1Title: 'حجز سريع عبر واتساب',
+        step1Desc: 'اختر الخدمة والوقت المناسب لك من النموذج أسفل الصفحة، وسيتم تأكيد موعدك مباشرة دون انتظار طويل على الهاتف.',
+        step2Title: 'فحص دقيق وأشعة رقمية',
+        step2Desc: 'يقوم الطبيب بفحص الحالة واستعراض الأشعة معك على الشاشة لشرح وضع كل ضرس أو سن بلغة بسيطة وواضحة.',
+        step3Title: 'خطة علاج وتكلفة مكتوبة',
+        step3Desc: 'تستلم خطة مفصلة تشمل عدد الزيارات، الخامات المستخدمة، والتكلفة الإجمالية الثابتة لتبدأ العلاج وأنت مطمئن.',
+        servicesEyebrow: 'التخصصات العلاجية',
+        servicesTitle: 'خدمات طب وتجميل الأسنان في مكان واحد',
+        filterAll: 'جميع الخدمات',
+        filterCosmetic: 'التجميل والتركيبات',
+        filterImplants: 'زراعة الأسنان',
+        filterGeneral: 'العلاج التحفظي والعصب',
+        filterOrtho: 'تقويم الأسنان',
+        srv1Price: 'تبدأ من ١٨,٠٠٠ ج.م',
+        srv1Title: 'زراعة الأسنان الموجهة ثلاثية الأبعاد',
+        srv1Desc: 'تعويض الأسنان المفقودة بغرسات تيتانيوم ألمانية أو سويسرية معتمدة، مع تخطيط رقمي بالأشعة المقطعية لضمان ثبات عالٍ ومظهر طبيعي.',
+        srv1Time: 'تقييم بالأشعة المقطعية',
+        srv2Price: 'تبدأ من ٦,٥٠٠ ج.م',
+        srv2Title: 'تركيبات الزيركون والإيماكس',
+        srv2Desc: 'تيجان وجسور خزفية عالية المتانة مصممة رقمياً بالماسح الضوئي دون طبعات تقليدية مزعجة، بدرجة لون مطابقة للأسنان الطبيعية.',
+        srv2Time: '٢ – ٣ زيارات',
+        srv3Price: 'تبدأ من ٧,٥٠٠ ج.م / سن',
+        srv3Title: 'عدسات الأسنان التجميلية (Veneers)',
+        srv3Desc: 'قشور خزفية رقيقة لتصحيح التصبغات الدائمة، الفراغات البسيطة، وتفاوت أطوال الأسنان مع الحفاظ على أكبر قدر ممكن من مينا الأسنان.',
+        srv3Time: 'معاينة رقمية مسبقة',
+        srv4Price: 'تبدأ من ٣,٠٠٠ ج.م',
+        srv4Title: 'علاج الجذور والعصب بالميكروسكوب',
+        srv4Desc: 'حشو عصب دقيق باستخدام أجهزة القياس الإلكترونية والميكروسكوب الجراحي لإنقاذ الضروس المتضررة وإنهاء الألم في أقل عدد من الجلسات.',
+        srv4Time: 'تخدير موضعي مريح',
+        srv5Price: 'تبدأ من ٢٥,٠٠٠ ج.م',
+        srv5Title: 'التقويم الشفاف والمعدني',
+        srv5Desc: 'تعديل اصطفاف الأسنان وإطباق الفكين باستخدام القوالب الشفافة القابلة للإزالة أو التقويم الثابت، مع خطة متابعة شهرية منتظمة.',
+        srv5Time: 'متاح بنظام التقسيط',
+        srv6Price: '٩٠٠ ج.م',
+        srv6Title: 'تنظيف الجير وتلميع الأسنان والكشف',
+        srv6Desc: 'إزالة الرواسب الجيرية والتصبغات السطحية بالموجات فوق الصوتية مع فحص وقائي شامل للحفاظ على صحة اللثة والأسنان.',
+        srv6Time: 'جلسة واحدة (٤٠ دقيقة)',
+        bookBtnLabel: 'احجز',
+        sterilBadge: 'معايير مكافحة العدوى',
+        sterilTitle: 'بروتوكول تعقيم صارم في كل غرفة علاج',
+        sterilSubtitle: 'سلامة المريض هي الأساس الأول في عيادتنا. نلتزم بتطبيق إجراءات التعقيم القياسية قبل وبعد كل مريض دون استثناء:',
+        steril1Title: 'أجهزة تعقيم أوتوكلاف (Class-B)',
+        steril1Desc: 'تعقيم الأدوات المعدنية بالبخار المضغوط وتغليفها في أكياس معقمة تُفتح أمامك.',
+        steril2Title: 'مستلزمات أحادية الاستخدام (Single-Use)',
+        steril2Desc: 'إبر التخدير، الأكواب، الماصات، والقفازات تُستخدم لمريض واحد فقط ثم يتم التخلص منها فوراً.',
+        steril3Title: 'تطهير الأسطح ووحدة الأسنان بين الحالات',
+        steril3Desc: 'تطهير شامل لكرسي العلاج ولوحات التحكم بمحاليل طبية معتمدة بعد كل زيارة.',
+        techEyebrow: 'التقنيات والجدول الزمني',
+        techTitle: 'مراحل العلاج والتقنيات المستخدمة',
+        techTab1: 'الماسح الضوئي والتركيبات',
+        techTab2: 'الزراعة الموجهة 3D',
+        techTab3: 'الميكروسكوب وعلاج العصب',
+        techStep1Label: 'الزيارة الأولى:',
+        techStep2Label: 'الزيارة الثانية:',
+        doctorsEyebrow: 'الفريق الطبي',
+        doctorsTitle: 'أطباء متخصصون بخبرة أكاديمية وعملية',
+        doctorsSubtitle: 'يحرص أطباؤنا على الاستماع لشكواك أولاً وشرح خطة العلاج بلغة واضحة دون مصطلحات معقدة.',
+        doc1Role: 'استشاري التركيبات وزراعة الأسنان',
+        doc1Name: 'د. كريم حسن',
+        doc1Bio: 'ماجستير الاستعاضة الصناعية وزراعة الأسنان. متخصص في إعادة تأهيل الفم الكامل، تركيبات الزيركون الرقمية، والزراعة الموجهة بالحاسوب.',
+        doc1Cta: 'احجز موعداً مع د. كريم',
+        doc2Role: 'أخصائية علاج الجذور وتجميل الأسنان',
+        doc2Name: 'د. فرح محمود',
+        doc2Bio: 'خبرة واسعة في علاج العصب بالميكروسكوب، الحشوات التجميلية الدقيقة، وتصميم الابتسامة التحفظي بأسلوب هادئ يناسب المرضى الأكثر قلقاً.',
+        doc2Cta: 'احجز موعداً مع د. فرح',
+        pricingEyebrow: 'الشفافية المالية',
+        pricingTitle: 'باقات الفحص والأسعار الاسترشادية وخيارات السداد',
+        pricingSubtitle: 'تُحدد التكلفة النهائية بدقة بعد الكشف والأشعة، وتُسلّم لك مكتوبة قبل بدء أي خطوة علاجية.',
+        p1Tag: 'الزيارة الأولى',
+        p1Title: 'كشف شامل + أشعة رقمية',
+        p1Price: '٥٠٠ ج.م',
+        p1Desc: 'تُخصم قيمة الكشف بالكامل من إجمالي خطة العلاج عند البدء.',
+        p2Tag: 'العناية الوقائية',
+        p2Title: 'تنظيف الجير وتلميع الأسنان',
+        p2Price: '٩٠٠ ج.م',
+        p2Desc: 'إزالة الرواسب الجيرية بالموجات فوق الصوتية مع تلميع لطيف للمينا.',
+        p3Tag: 'التركيبات',
+        p3Title: 'طربوش زيركون ألماني',
+        p3Price: '٦,٥٠٠ ج.م',
+        p3Desc: 'تصميم رقمي بالماسح الضوئي مع ضمان على جودة الخامة والانطباق.',
+        p4Tag: 'الزراعة',
+        p4Title: 'زراعة سن واحد متكاملة',
+        p4Price: '١٨,٠٠٠ ج.م',
+        p4Desc: 'تشمل الغرسة التيتانيوم والدعامة والتركيبة النهائية حسب تقييم العظم.',
+        payTitle: 'طرق الدفع المتاحة في العيادة',
+        paySubtitle: 'نوفر وسائل دفع متنوعة وخطط تقسيط ميسرة للتركيبات والزراعة والتقويم:',
+        payCash: 'كاش (Cash)',
+        payInstallments: 'خطط تقسيط مرنة',
+        reviewsEyebrow: 'آراء المراجعين',
+        reviewsTitle: 'تجارب مرضانا في التجمع الخامس',
+        rev1Text: '"أكتر حاجة ريحتني إن الدكتور شرح لي خطة العلاج بالتفصيل وكتب التكلفة كاملة من أول زيارة، ومفيش أي تأخير عن ميعاد الحجز."',
+        rev1Author: 'نور عبدالرحمن',
+        rev1Service: 'تركيبات زيركون',
+        rev2Text: '"كنت متوتر جداً من حشو العصب، لكن د. فرح كانت هادئة جداً والتخدير كان مريح وخلصنا الجلسة بدون أي ألم."',
+        rev2Author: 'عمر هاني',
+        rev2Service: 'علاج الجذور',
+        rev3Text: '"العيادة نظيفة جداً والتعقيم واضح من أول ما بتقعد على الكرسي، والدفع بإنستاباي سهل وسريع."',
+        rev3Author: 'سلمى مصطفى',
+        rev3Service: 'تنظيف وكشف دوري',
+        faqEyebrow: 'الأسئلة الشائعة',
+        faqTitle: 'إجابات واضحة قبل زيارتك',
+        faq1Q: 'هل أستلم تكلفة العلاج كاملة قبل البدء؟',
+        faq1A: 'نعم. بعد الكشف والأشعة في الزيارة الأولى، يوضح لك الطبيب خطة العلاج مكتوبة بالتكلفة الإجمالية وعدد الجلسات، ولا يتم بدء أي إجراء إلا بعد موافقتك.',
+        faq2Q: 'كم تستغرق الزيارة الأولى؟',
+        faq2A: 'تستغرق الزيارة الأولى من ٣٠ إلى ٤٥ دقيقة وتشمل الفحص السريري، الأشعة الرقمية الموضعية إذا لزم الأمر، ومناقشة الخطة العلاجية المناسبة لحالتك.',
+        faq3Q: 'هل يتوفر تقسيط للتركيبات أو زراعة الأسنان؟',
+        faq3A: 'نعم، تتوفر أنظمة تقسيط مباشرة على مراحل العلاج أو عبر البطاقات البنكية، بالإضافة إلى إمكانية السداد عبر InstaPay وVodafone Cash.',
+        faq4Q: 'هل تستقبلون حالات الطوارئ وألم الأسنان المفاجئ؟',
+        faq4A: 'نخصص مواعيد يومية للحالات العاجلة لتخفيف الألم الحاد أو التعامل مع كسر الأسنان والتركيبات. يمكنك التواصل مباشرة عبر واتساب أو الهاتف لتحديد أقرب موعد في نفس اليوم.',
+        formEyebrow: 'حجز سريع ومباشر',
+        formTitle: 'احجز موعدك عبر واتساب في ثوانٍ',
+        formSubtitle: 'أدخل بياناتك وسيتم تجهيز رسالة واتساب منسقة لإرسالها مباشرة إلى موظف الاستقبال.',
+        labelName: 'الاسم بالكامل *',
+        labelPhone: 'رقم الموبايل المصري (واتساب) *',
+        phoneErrorMsg: 'يرجى إدخال رقم موبايل مصري صحيح مكون من ١١ رقماً يبدأ بـ 010 أو 011 أو 012 أو 015.',
+        labelService: 'الخدمة المطلوبة',
+        labelTime: 'الفترة المفضلة',
+        submitBookingBtn: 'إرسال طلب الحجز عبر واتساب',
+        locTitle: 'موقع العيادة ومواعيد العمل',
+        locAddressLabel: 'العنوان',
+        locParking: 'موقف سيارات متاح أمام المبنى الطبي',
+        locHoursLabel: 'مواعيد العمل',
+        locFriday: 'الجمعة: مغلق',
+        directWaLabel: 'محادثة واتساب مباشرة',
+        footerTagline: 'طب وتجميل وزراعة الأسنان — التجمع الخامس، القاهرة الجديدة',
+        rightsText: 'جميع الحقوق محفوظة.',
+        mobileCall: 'اتصال',
+        mobileWa: 'واتساب',
+        mobileBook: 'احجز الآن',
+      },
+      en: {
+        demoBanner: 'Customizable Interactive Portfolio Demo — Ready to connect directly to your clinic’s WhatsApp.',
+        topSterilization: 'Class-B Autoclave Sterilization & Single-Use Instruments',
+        brandSubtitle: 'Fifth Settlement • New Cairo',
+        navSteps: 'How It Works',
+        navServices: 'Services',
+        navTech: 'Technology',
+        navDoctors: 'Doctors',
+        navPricing: 'Pricing & Payment',
+        navFaq: 'FAQ',
+        navBookBtn: 'Book Now',
+        heroBadge: 'Fifth Settlement • New Cairo',
+        heroTitle: 'A Written Treatment Plan and Fixed Price Before Any Procedure Begins',
+        heroSubtitle: 'At Dentistry of Cairo in Fifth Settlement, every visit starts with a thorough exam and digital imaging so you know your exact treatment timeline and fixed cost upfront—with zero surprises.',
+        heroCtaPrimary: 'Book via WhatsApp',
+        heroCtaSecondary: 'Direct Clinic Call',
+        heroPill1: 'Fixed Written Cost Upfront',
+        heroPill2: 'Autoclave Sterilization',
+        heroPill3: 'InstaPay & Installments',
+        firstVisitCardTitle: 'What Your First Visit Includes',
+        firstVisitDuration: '30 – 45 Mins',
+        firstVisitItem1: 'Comprehensive dental & gum examination and pain evaluation',
+        firstVisitItem2: 'Targeted digital X-ray imaging when clinically needed',
+        firstVisitItem3: 'Clear walkthrough of suitable treatment options',
+        firstVisitItem4: 'Written treatment plan with fixed pricing & visit count',
+        stepsEyebrow: 'Your Visit Process',
+        stepsTitle: 'How Your Visit Works in 3 Clear Steps',
+        stepsSubtitle: 'We respect your time and ensure you have full clarity before committing to any treatment.',
+        step1Title: 'Quick WhatsApp Booking',
+        step1Desc: 'Select your preferred service and time slot below to launch a ready-to-send WhatsApp booking message in seconds.',
+        step2Title: 'Exam & Digital X-Ray Walkthrough',
+        step2Desc: 'Your dentist reviews your digital scans with you on-screen, explaining every finding in plain, straightforward terms.',
+        step3Title: 'Written Treatment & Cost Plan',
+        step3Desc: 'Receive a written breakdown covering required sessions, materials used, and total fixed cost before starting.',
+        servicesEyebrow: 'Clinical Specialties',
+        servicesTitle: 'Comprehensive Dental Treatments Under One Roof',
+        filterAll: 'All Services',
+        filterCosmetic: 'Cosmetic & Crowns',
+        filterImplants: 'Dental Implants',
+        filterGeneral: 'Restorative & Root Canal',
+        filterOrtho: 'Orthodontics',
+        srv1Price: 'From 18,000 EGP',
+        srv1Title: '3D-Guided Dental Implants',
+        srv1Desc: 'Permanent tooth replacement using certified European titanium implants planned with 3D CBCT imaging for lasting stability.',
+        srv1Time: 'CBCT 3D Planning',
+        srv2Price: 'From 6,500 EGP',
+        srv2Title: 'Zirconia & E-Max Crowns',
+        srv2Desc: 'High-strength ceramic crowns and bridges designed digitally via optical scanning—no uncomfortable impression trays.',
+        srv2Time: '2 – 3 Visits',
+        srv3Price: 'From 7,500 EGP / tooth',
+        srv3Title: 'Porcelain Veneers',
+        srv3Desc: 'Thin, custom-shaded ceramic veneers to correct stubborn discoloration, gaps, and uneven edges while preserving healthy enamel.',
+        srv3Time: 'Digital Smile Preview',
+        srv4Price: 'From 3,000 EGP',
+        srv4Title: 'Microscopic Root Canal Therapy',
+        srv4Desc: 'Precision endodontic care using electronic apex locators and surgical magnification to relieve pain and save natural teeth.',
+        srv4Time: 'Comfortable Local Anesthesia',
+        srv5Price: 'From 25,000 EGP',
+        srv5Title: 'Clear Aligners & Braces',
+        srv5Desc: 'Discreet removable aligners or fixed orthodontic braces tailored to your bite alignment with structured monthly follow-ups.',
+        srv5Time: 'Installment Plans Available',
+        srv6Price: '900 EGP',
+        srv6Title: 'Scaling, Polishing & Checkup',
+        srv6Desc: 'Ultrasonic tartar and surface stain removal paired with a complete preventive exam for healthy gums and teeth.',
+        srv6Time: 'Single Session (40 Mins)',
+        bookBtnLabel: 'Book',
+        sterilBadge: 'Infection Control Standards',
+        sterilTitle: 'Strict Sterilization Protocol in Every Suite',
+        sterilSubtitle: 'Patient safety comes first. Every treatment room undergoes full sterilization between appointments:',
+        steril1Title: 'Class-B Autoclave Sterilization',
+        steril1Desc: 'All reusable instruments are pressurized-steam sterilized and sealed in indicator pouches opened chairside.',
+        steril2Title: 'Single-Use Disposable Tools',
+        steril2Desc: 'Anesthetic needles, cups, suction tips, and gloves are strictly single-patient use and disposed of immediately.',
+        steril3Title: 'Full Suite Surface Disinfection',
+        steril3Desc: 'Dental chairs, delivery units, and touch surfaces are sanitized with hospital-grade disinfectants after each visit.',
+        techEyebrow: 'Technology & Timelines',
+        techTitle: 'Procedures & Clinical Timelines',
+        techTab1: '3D Optical Scanner',
+        techTab2: '3D Guided Implants',
+        techTab3: 'Endodontic Microscope',
+        techStep1Label: 'First Visit:',
+        techStep2Label: 'Second Visit:',
+        doctorsEyebrow: 'Medical Team',
+        doctorsTitle: 'Experienced Specialists Focused on Clear Communication',
+        doctorsSubtitle: 'Our doctors listen to your concerns first and explain every option clearly without jargon.',
+        doc1Role: 'Prosthodontics & Implant Consultant',
+        doc1Name: 'Dr. Karim Hassan',
+        doc1Bio: 'Master’s in Prosthodontics & Implantology. Specializes in full-mouth rehabilitation, digital zirconia restorations, and computer-guided implants.',
+        doc1Cta: 'Book with Dr. Karim',
+        doc2Role: 'Endodontics & Cosmetic Specialist',
+        doc2Name: 'Dr. Farah Mahmoud',
+        doc2Bio: 'Experienced in microscopic root canal therapy, precision composite restorations, and conservative smile design with a calm chairside manner.',
+        doc2Cta: 'Book with Dr. Farah',
+        pricingEyebrow: 'Financial Clarity',
+        pricingTitle: 'Consultation Packages, Guide Pricing & Payment Options',
+        pricingSubtitle: 'Exact fees are confirmed after your exam and X-ray and provided in writing before any procedure begins.',
+        p1Tag: 'First Visit',
+        p1Title: 'Full Exam + Digital X-Ray',
+        p1Price: '500 EGP',
+        p1Desc: 'Consultation fee is fully credited toward your treatment plan once started.',
+        p2Tag: 'Preventive Care',
+        p2Title: 'Ultrasonic Scaling & Polish',
+        p2Price: '900 EGP',
+        p2Desc: 'Gentle tartar and plaque removal with enamel-safe polishing.',
+        p3Tag: 'Restorations',
+        p3Title: 'German Zirconia Crown',
+        p3Price: '6,500 EGP',
+        p3Desc: 'Digitally scanned and milled for accurate fit and natural shade match.',
+        p4Tag: 'Implants',
+        p4Title: 'Complete Single Tooth Implant',
+        p4Price: '18,000 EGP',
+        p4Desc: 'Includes titanium implant fixture, abutment, and final crown based on bone assessment.',
+        payTitle: 'Accepted Payment Methods',
+        paySubtitle: 'We support convenient local payment methods and flexible installments for major treatments:',
+        payCash: 'Cash (EGP)',
+        payInstallments: 'Flexible Installments',
+        reviewsEyebrow: 'Patient Feedback',
+        reviewsTitle: 'What Our Fifth Settlement Patients Say',
+        rev1Text: '"What reassured me most was receiving the full treatment plan and exact cost in writing on day one, with zero waiting time."',
+        rev1Author: 'Nour Abdelrahman',
+        rev1Service: 'Zirconia Crowns',
+        rev2Text: '"I was very anxious about getting a root canal, but Dr. Farah was so calm and thorough that the session was completely painless."',
+        rev2Author: 'Omar Hany',
+        rev2Service: 'Root Canal Therapy',
+        rev3Text: '"Spotless clinic, visible sterilization pouches opened in front of you, and super smooth payment via InstaPay."',
+        rev3Author: 'Salma Mostafa',
+        rev3Service: 'Routine Checkup & Cleaning',
+        faqEyebrow: 'Frequently Asked Questions',
+        faqTitle: 'Clear Answers Before Your Visit',
+        faq1Q: 'Do I receive the full treatment cost before starting?',
+        faq1A: 'Yes. Following your exam and X-rays on the first visit, you receive a written treatment plan with the fixed total cost and number of sessions before any procedure begins.',
+        faq2Q: 'How long does the first visit take?',
+        faq2A: 'Your initial visit lasts 30 to 45 minutes and includes a clinical exam, targeted digital X-rays if needed, and a complete walkthrough of your treatment plan.',
+        faq3Q: 'Are installment plans available for crowns, implants, or braces?',
+        faq3A: 'Yes. We offer staged treatment installments and bank installment options, alongside Cash, Visa/Mastercard, InstaPay, and Vodafone Cash.',
+        faq4Q: 'Do you accommodate urgent toothaches and dental emergencies?',
+        faq4A: 'We reserve daily slots for urgent pain relief, broken teeth, or dislodged crowns. Message us on WhatsApp or call directly for same-day availability.',
+        formEyebrow: 'Direct Booking',
+        formTitle: 'Book Your Appointment via WhatsApp in Seconds',
+        formSubtitle: 'Fill in your details to generate a formatted WhatsApp message ready to send to our reception desk.',
+        labelName: 'Full Name *',
+        labelPhone: 'Egyptian Mobile Number (WhatsApp) *',
+        phoneErrorMsg: 'Please enter a valid 11-digit Egyptian mobile number starting with 010, 011, 012, or 015.',
+        labelService: 'Requested Service',
+        labelTime: 'Preferred Time',
+        submitBookingBtn: 'Send Booking via WhatsApp',
+        locTitle: 'Clinic Location & Hours',
+        locAddressLabel: 'Address',
+        locParking: 'Parking available outside the medical center',
+        locHoursLabel: 'Working Hours',
+        locFriday: 'Friday: Closed',
+        directWaLabel: 'Direct WhatsApp Chat',
+        footerTagline: 'Cosmetic, Restorative & Implant Dentistry — Fifth Settlement, New Cairo',
+        rightsText: 'All Rights Reserved.',
+        mobileCall: 'Call',
+        mobileWa: 'WhatsApp',
+        mobileBook: 'Book Now',
+      },
+    };
+
+    // Technology Showcase Data (Arabic & English)
+    const TECH_ITEMS = [
+      {
+        img: 'https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=800&q=85',
+        ar: {
+          heading: 'الماسح الضوئي ثلاثي الأبعاد للتركيبات',
+          timeline: '٢ – ٣ زيارات',
+          body: 'بدلاً من عجينة المقاسات التقليدية التي تسبب الغثيان، نستخدم كاميرا مسح ضوئي دقيقة لأخذ نموذج رقمي ثلاثي الأبعاد للأسنان في دقائق، مما يرفع دقة انطباق التركيبة ويقلل وقت التعديل.',
+          v1: 'التحضير والمسح الضوئي واختيار درجة اللون',
+          v2: 'تجربة التركيبة النهائية وتثبيتها بدقة',
+        },
+        en: {
+          heading: '3D Optical Intraoral Scanner',
+          timeline: '2 – 3 Visits',
+          body: 'Instead of messy traditional impression trays, we use a high-precision optical scanner to capture a 3D digital model of your teeth in minutes—improving crown fit and reducing chair time.',
+          v1: 'Tooth preparation, 3D digital scan & shade matching',
+          v2: 'Final ceramic crown try-in & precision bonding',
+        },
+      },
+      {
+        img: 'https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=800&q=85',
+        ar: {
+          heading: 'التخطيط ثلاثي الأبعاد لزراعة الأسنان (CBCT)',
+          timeline: 'مرحلتان',
+          body: 'نعتمد على الأشعة المقطعية ثلاثية الأبعاد لتحديد كثافة العظم وموضع الأعصاب بدقة ملليمترية قبل وضع الغرسة، مما يجعل الإجراء أكثر أماناً وسرعة في التعافي.',
+          v1: 'الأشعة المقطعية ووضع الغرسة التيتانيوم',
+          v2: 'تثبيت التركيبة النهائية بعد التئام العظم',
+        },
+        en: {
+          heading: '3D CBCT Guided Implant Planning',
+          timeline: '2 Stages',
+          body: 'Using 3D cone-beam imaging, we map bone density and nerve pathways down to the millimeter before placing the titanium implant—ensuring predictable healing and stability.',
+          v1: '3D CBCT scan & guided titanium implant placement',
+          v2: 'Custom abutment & final ceramic crown placement',
+        },
+      },
+      {
+        img: 'https://images.unsplash.com/photo-1598256989800-fe5f95da9787?auto=format&fit=crop&w=800&q=85',
+        ar: {
+          heading: 'علاج الجذور بالميكروسكوب وجهاز قياس القنوات',
+          timeline: '١ – ٢ جلسة',
+          body: 'يتيح التكبير المجهري رؤية القنوات العصبية الدقيقة وتنظيفها بالكامل، مما يرفع نسبة نجاح حشو العصب ويحافظ على الضرس الطبيعي لسنوات طويلة.',
+          v1: 'تنظيف القنوات العصبية تحت التكبير المجهري',
+          v2: 'الحشو النهائي وتدعيم الضرس بتركيبة واقية',
+        },
+        en: {
+          heading: 'Microscopic Root Canal & Apex Locator',
+          timeline: '1 – 2 Sessions',
+          body: 'High-magnification optics allow the specialist to locate and thoroughly disinfect micro-canals, maximizing long-term tooth preservation with minimal post-visit sensitivity.',
+          v1: 'Microscopic canal cleaning & electronic measurement',
+          v2: '3D root sealing & protective crown restoration',
+        },
+      },
+    ];
+
+    let currentLang = 'ar';
+    let currentTechIdx = 0;
+
+    // Initialize Clinic Config into DOM
+    function applyClinicConfig() {
+      document.querySelectorAll('.clinic-name-text').forEach((el) => (el.textContent = CLINIC_CONFIG.name));
+      document.querySelectorAll('.clinic-phone-display').forEach((el) => (el.textContent = CLINIC_CONFIG.phoneDisplay));
+      document.querySelectorAll('.clinic-phone-link').forEach((el) => (el.href = `tel:${CLINIC_CONFIG.phoneTel}`));
+
+      const defaultWaMsg = encodeURIComponent(
+        currentLang === 'ar'
+          ? `مرحباً عيادة ${CLINIC_CONFIG.name}، أرغب في الاستفسار وحجز موعد.`
+          : `Hello ${CLINIC_CONFIG.name}, I would like to inquire about booking an appointment.`
+      );
+      const waHref = `https://wa.me/${CLINIC_CONFIG.whatsappNumber}?text=${defaultWaMsg}`;
+      document.getElementById('direct-whatsapp-btn').href = waHref;
+      document.getElementById('mobile-wa-bar-btn').href = waHref;
+
+      document.querySelectorAll('.clinic-address-text').forEach((el) => {
+        el.textContent = currentLang === 'ar' ? CLINIC_CONFIG.addressAr : CLINIC_CONFIG.addressEn;
+      });
+      document.querySelectorAll('.clinic-hours-text').forEach((el) => {
+        el.textContent = currentLang === 'ar' ? CLINIC_CONFIG.hoursAr : CLINIC_CONFIG.hoursEn;
+      });
+    }
+
+    // Language Switcher (AR <-> EN)
+    function toggleLanguage() {
+      currentLang = currentLang === 'ar' ? 'en' : 'ar';
+      document.documentElement.lang = currentLang;
+      document.documentElement.dir = currentLang === 'ar' ? 'rtl' : 'ltr';
+      document.getElementById('lang-toggle').textContent = currentLang === 'ar' ? 'EN' : 'عربي';
+
+      const dict = TRANSLATIONS[currentLang];
+      document.querySelectorAll('[data-i18n]').forEach((el) => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key]) el.textContent = dict[key];
+      });
+
+      const nameInput = document.getElementById('patient-name');
+      nameInput.placeholder =
+        currentLang === 'ar'
+          ? nameInput.getAttribute('data-placeholder-ar')
+          : nameInput.getAttribute('data-placeholder-en');
+
+      selectTechTab(currentTechIdx, document.querySelectorAll('.tech-tab')[currentTechIdx]);
+      applyClinicConfig();
+    }
+
+    // Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileMenuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+    document.querySelectorAll('.mobile-link').forEach((link) => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+
+    // Service Category Filter
+    function filterServices(category, clickedBtn) {
+      document.querySelectorAll('.filter-btn').forEach((btn) => {
+        btn.classList.remove('active', 'bg-emeraldDeep', 'text-white');
+        btn.classList.add('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+      });
+      clickedBtn.classList.add('active', 'bg-emeraldDeep', 'text-white');
+      clickedBtn.classList.remove('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+
+      document.querySelectorAll('.service-card').forEach((card) => {
+        const cardCat = card.getAttribute('data-category');
+        if (category === 'all' || cardCat === category) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+    }
+
+    // Smooth Scroll to On-Page Booking Form & Pre-select Service
+    function bookService(serviceName) {
+      const selectEl = document.getElementById('booking-service');
+      let matched = false;
+      for (const opt of selectEl.options) {
+        if (opt.value.includes(serviceName) || serviceName.includes(opt.value)) {
+          selectEl.value = opt.value;
+          matched = true;
+          break;
+        }
+      }
+      if (!matched) {
+        const customOpt = new Option(serviceName, serviceName, true, true);
+        selectEl.add(customOpt);
+      }
+
+      document.getElementById('quick-booking').scrollIntoView({ behavior: 'smooth' });
+      setTimeout(() => document.getElementById('patient-name').focus(), 450);
+    }
+
+    // Technology & Timeline Tabs
+    function selectTechTab(index, btn) {
+      currentTechIdx = index;
+      document.querySelectorAll('.tech-tab').forEach((tab) => {
+        tab.classList.remove('active', 'bg-emeraldDeep', 'text-white');
+        tab.classList.add('bg-white', 'text-emeraldDeep', 'border', 'border-beigeWarm-border');
+      });
+      if (btn) {
+        btn.classList.add('active', 'bg-emeraldDeep', 'text-white');
+        btn.classList.remove('bg-white', 'text-emeraldDeep', 'border', 'border-beigeWarm-border');
+      }
+
+      const item = TECH_ITEMS[index];
+      const copy = item[currentLang];
+      document.getElementById('tech-image').src = item.img;
+      document.getElementById('tech-heading').textContent = copy.heading;
+      document.getElementById('tech-timeline').textContent = copy.timeline;
+      document.getElementById('tech-body').textContent = copy.body;
+      document.getElementById('tech-visit-1').textContent = copy.v1;
+      document.getElementById('tech-visit-2').textContent = copy.v2;
+    }
+
+    // Normalize Eastern Arabic Numerals (٠-٩) -> Western Digits (0-9)
+    function normalizeEgyptianPhone(raw) {
+      const easternToWestern = raw.replace(/[٠-٩]/g, (d) => '٠١٢٣٤٥٦٧٨٩'.indexOf(d));
+      let digits = easternToWestern.replace(/[\s\-()]/g, '');
+      if (digits.startsWith('+20')) digits = '0' + digits.slice(3);
+      else if (digits.startsWith('20') && digits.length === 12) digits = '0' + digits.slice(2);
+      return digits;
+    }
+
+    const phoneInput = document.getElementById('patient-phone');
+    const phoneError = document.getElementById('phone-error');
+
+    phoneInput.addEventListener('input', () => {
+      const normalized = normalizeEgyptianPhone(phoneInput.value);
+      if (phoneInput.value !== normalized && /[٠-٩]/.test(phoneInput.value)) {
+        phoneInput.value = normalized;
+      }
+      phoneError.classList.add('hidden');
+    });
+
+    // WhatsApp Booking Form Validation & Launch
+    document.getElementById('whatsapp-booking-form').addEventListener('submit', function (e) {
+      e.preventDefault();
+
+      const name = document.getElementById('patient-name').value.trim();
+      const phone = normalizeEgyptianPhone(phoneInput.value.trim());
+      const service = document.getElementById('booking-service').value;
+      const timePref = document.getElementById('booking-time').value;
+
+      if (!name) {
+        document.getElementById('patient-name').focus();
+        return;
+      }
+
+      // Egyptian mobile validation: 010, 011, 012, or 015 followed by 8 digits
+      const egyptMobileRegex = /^01[0125][0-9]{8}$/;
+      if (!egyptMobileRegex.test(phone)) {
+        phoneError.classList.remove('hidden');
+        phoneInput.focus();
+        return;
+      }
+
+      phoneError.classList.add('hidden');
+
+      const message =
+        currentLang === 'ar'
+          ? `مرحباً عيادة ${CLINIC_CONFIG.name}، أرغب في حجز موعد:\n• الاسم: ${name}\n• الموبايل: ${phone}\n• الخدمة: ${service}\n• الفترة المفضلة: ${timePref}`
+          : `Hello ${CLINIC_CONFIG.name}, I would like to book an appointment:\n• Name: ${name}\n• Mobile: ${phone}\n• Service: ${service}\n• Preferred Time: ${timePref}`;
+
+      const whatsappUrl = `https://wa.me/${CLINIC_CONFIG.whatsappNumber}?text=${encodeURIComponent(message)}`;
+      window.open(whatsappUrl, '_blank', 'noopener');
+    });
+
+    // Boot
+    document.getElementById('year-display').textContent = new Date().getFullYear();
+    applyClinicConfig();
+    lucide.createIcons();
+  </script>
+</body>
+</html>
